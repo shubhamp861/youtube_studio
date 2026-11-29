@@ -1,0 +1,2178 @@
+====================================================================================================
+TITLE: Why Do We Pay With Money Instead of Just Swapping Things?
+====================================================================================================
+Script + Production Sheet (Mode C, everyday-question essay)
+Total scenes: 122 | Narration: about 10:01 | Scenes end: 10:03 | Pace: 200 words per minute
+
+====================================================================================================
+PART 1. HOW TO READ THIS FILE
+====================================================================================================
+Every scene is one card. Each card tells you: how long the image stays on screen (HOLD), when it
+starts and ends, which words of the narration it starts on, the exact image to generate, how it
+moves, what text to show, the sound effect, the ambience bed, and which music cue is playing.
+
+Card layout:
+  SCENE n | start - end | HOLD x seconds
+  VOICE STARTS AT : first words of the narration for this image
+  IMAGE PROMPT    : paste STYLE LOCK + (CHARACTER block if protagonist is in it) + this prompt
+  MOTION          : camera move; transition INTO the scene
+  ON-SCREEN TEXT  : exact words to add in the editor (none = no text)
+  SOUND EFFECT    : one-off effect and trigger word
+  AMBIENCE        : low background bed under the voice
+  MUSIC           : which cue from the cue sheet is playing
+
+====================================================================================================
+PART 2. KEEP IMAGES IN ONE THEME (READ BEFORE GENERATING)
+====================================================================================================
+
+STYLE LOCK (paste at the start of EVERY image prompt):
+  16:9, 1920x1080, flat 2D doodle illustration, clean dark outlines, simple shapes, soft flat
+  colours, minimal shading, no photorealism, no 3D, no gradients except sky, no text except the
+  labels stated in the prompt. Keep important content inside the central 90% of the frame. Keep the
+  top-right corner free of important detail. Real-world scenes use bright flat colours (sky blue,
+  warm street colours). Diagrams use a cream paper background with handwritten block capitals,
+  arrows, split screens and small icons.
+
+CHARACTER BLOCK (paste in every prompt that has the protagonist):
+  THE PROTAGONIST: round-headed stick figure, plain skin-tone head, simple dot eyes, expressive
+  eyebrows and mouth, teal sweater, blue jeans, brown satchel. (Village scenes 20-26 and flashbacks:
+  same face, plain brown tunic, no satchel, called 'the protagonist as a farmer'.)
+
+PROMPT FORMULA:  [STYLE LOCK] + [CHARACTER block if the protagonist is in the scene] + [IMAGE PROMPT from the scene card]
+
+CHARACTER SHEET (same look in every scene):
+  The protagonist: Round-headed stick figure, plain skin-tone head, simple dot eyes, expressive
+                   brows and mouth, teal sweater, blue jeans, brown satchel. Appears in modern
+                   scenes. Same face, proportions and colours in every scene.
+  The protagonist as a farmer: Same face as above, plain brown tunic, no satchel, no jeans. Used
+                               only for the village (5,000 years ago) story and flashbacks.
+  Tea seller: Stick figure with a white apron, steel kettle and glass cups. Always cheerful. Same
+              chai stall every time (orange kettle accent, tiled counter, biscuit jars).
+  Cobbler, potter, other sellers: Simple stick figures with ONE trade prop each (cobbler: sandal and
+                                  bench; potter: clay pot and wheel; vegetable seller: cart of
+                                  tomatoes and spinach).
+  Crowds: Small stick figures. Dark period clothes in history scenes, modern casual clothes in
+          street scenes, plain grey clothes in the prisoner-of-war camp scenes.
+  Banknote: Cream-green rectangle with a tiny round face. It can look judging, sleepy or worried.
+            Never draw a real, readable Indian banknote.
+  Phone: Plain glass rectangle, no brand, no logo.
+  Real people (Sher Shah Suri, an economist, an official): Simple stick figures with ONE period prop
+                                                           and a name label. Never realistic
+                                                           likenesses.
+
+Recurring visual jokes:
+  - A thought bubble with a crossed-out item.
+  - A banknote with a tiny judging face.
+  - A giant question mark hanging over confusing moments.
+
+CONSISTENCY RULES:
+  1. Before making any scene, generate ONE reference image of the protagonist (teal sweater, jeans,
+     satchel) and ONE of the tea seller at the chai stall. Save them. Use them as the character
+     reference (or 'image prompt / style reference') for every later image.
+  2. Paste the STYLE LOCK at the start of every image prompt. Paste the CHARACTER block too in any
+     scene that includes the protagonist.
+  3. Use the same seed number (or the same style reference code) for the whole video if your tool
+     supports it.
+  4. Colour palette stays fixed: bright flat colours (sky blue, warm street colours) for real
+     scenes; cream paper background for diagrams. Each scene has ONE orange (or other stated) accent
+     colour. Do not add extra accents.
+  5. Keep the top-right corner empty of important detail (watermark space).
+  6. Do not add any text to the image except the labels listed in the 'On-screen text' line. The
+     editor adds the on-screen text in the video editor, in handwritten block capitals, black on a
+     light area, 0.3 s after the cut.
+  7. Never show realistic faces, realistic money, brand logos, or gore. Keep everything doodle-
+     style.
+  8. Alternate shot sizes. Never show the same composition twice in a row.
+  9. If one image comes out in a different style, regenerate it. Do not mix styles.
+
+====================================================================================================
+PART 3. PRODUCTION BRIEF
+====================================================================================================
+  Total duration: about 10:01 of narration (2,003 words). Scenes end at 10:03. Music tail ends about
+                  10:06.
+  Narration speed: 200 words per minute (Mode C default). Seconds per word = 0.3.
+  Number of scenes: 122
+  Average seconds per image: about 5.0 (range 3-9 s)
+  Timing note: All timings are estimates (plus or minus 5%). Re-time to the real voice file. Send me
+               the timestamped transcript or the audio length and I will rebuild the times.
+  Watermark corner: top-right (keep clear)
+  Cut rules: Cut only at a sentence or clause boundary. First 15 seconds use the fast end (3-5 s).
+             Hold longer (up to 10 s) for the thesis, big numbers and the final line. Speed up
+             during lists and fast pivots.
+  Transitions: Hard cut is the default. 0.3 s dissolve for time jumps. Dip to cream 0.5 s at chapter
+               changes. Dip to black 0.5 s before the last scene.
+  Sound plan: Music bed under the voice at all times (see Music). Very low ambience beds at the
+              start (street), village scenes, Yap scenes, camp scenes and the ending. Soft marker
+              scribble on labels, soft whoosh on diagram draw-ons, soft ding on key reveals, a coin
+              clink for the first coin, a cash-register ding for a price. At most one effect per
+              four scenes. No loud stingers, no laugh tracks.
+
+====================================================================================================
+PART 4. MUSIC
+====================================================================================================
+  Genre and mood: Curious, modern, minimal. Starts light and inquisitive, turns playful for the
+                  barter story, takes a period flavour for coins and stone money, goes neutral and
+                  steady for the three reasons, steadier and slightly serious for paper money and
+                  trust, wistful and warm for the ending.
+  Tempo: 80-100 BPM
+  Instruments: Minimal piano, plucked strings, soft electronic pulse, light marimba and shaker,
+               lute, harp and soft frame drum for history, warm pad and low cello for the trust
+               section.
+  Mix: Keep music 18-24 dB below the voice while speaking, up to 10-12 dB below in pauses. Duck 3-4
+       dB more on key sentences ('Money did not win because it was special.', 'The money was the
+       shared memory.'). No lyrics, no prominent melody under speech.
+  Silence: Thin to near-silence for 2-3 s before 'And then it stops working' (about 1:17-1:20) and
+           again before 'The tea was real.' (about 9:54-9:56).
+  Ending: Solo piano holds the final line. Music ends about 5 s after the last word (10:06) with a
+          gentle tail.
+
+CUE SHEET:
+  CUE 1 | 0:00 - 1:25 | Hook and reframing question
+    Mood: Curious, light
+    Instruments: Minimal piano, soft plucked strings, faint electronic pulse
+    Tempo: 92 BPM | Energy: 2 | Level vs voice: -22 dB
+    Search words: curious minimal piano pizzicato light pulse
+    Transition: Fade in from silence over 2 s; thin to near-silence 1:17-1:20; cross-fade 2 s
+  CUE 2 | 1:25 - 2:53 | Barter story, price problem, shortcut
+    Mood: Wry, bouncy
+    Instruments: Pizzicato strings, marimba, light shaker
+    Tempo: 100 BPM | Energy: 3 | Level vs voice: -22 dB
+    Search words: quirky pizzicato marimba playful explainer
+    Transition: Cross-fade 2 s
+  CUE 3 | 2:53 - 4:01 | Coins, Lydia, India, Yap stones
+    Mood: Warm, period flavour
+    Instruments: Lute, harp, soft frame drum, low flute
+    Tempo: 90 BPM | Energy: 3 | Level vs voice: -22 dB
+    Search words: lute harp light ancient curious documentary
+    Transition: Cross-fade 2 s
+  CUE 4 | 4:01 - 6:29 | The stack: middleman, memory, ruler
+    Mood: Neutral, steady
+    Instruments: Piano, plucked strings, soft electronic pulse
+    Tempo: 96 BPM | Energy: 3 | Level vs voice: -22 dB (duck 3 dB on key lines)
+    Search words: modern minimal piano pulse explainer neutral
+    Transition: Cross-fade 2 s
+  CUE 5 | 6:29 - 9:09 | Paper money, trust, demonetisation, camps, mirror
+    Mood: Steady, slightly serious
+    Instruments: Warm pad, piano, low cello, muted pulse
+    Tempo: 94 BPM | Energy: 3 then 2 | Level vs voice: -22 dB
+    Search words: warm pad cello piano reflective documentary
+    Transition: Thin the pulse at 8:03; cross-fade 2 s
+  CUE 6 | 9:09 - 10:06 | Callback ending
+    Mood: Wistful, warm
+    Instruments: Solo piano, soft strings
+    Tempo: 80 BPM | Energy: 2 | Level vs voice: -20 dB (up to -12 dB in pauses)
+    Search words: solo piano wistful warm ending soft strings
+    Transition: Near-silence 9:54-9:56; final piano note on 'all of us keep it'; tail to 10:06
+
+AMBIENCE BEDS:
+  Scenes 1-8: Very low street ambience (scooters, distant chatter)
+  Scenes 21-25: Very low village ambience (hens, distant chatter)
+  Scenes 45-49: Very low sea waves ambience
+  Scenes 99-104: Very low wind ambience
+  Scenes 121-122: Very low stall hum only (near-silence)
+
+====================================================================================================
+PART 5. NARRATION SCRIPT (send this text to the voice tool)
+====================================================================================================
+
+TITLE: Why Do We Pay With Money Instead of Just Swapping Things?
+---
+Right now, there is probably a small rectangle in your pocket. It might be glass and metal, or it
+might be a folded note with a face printed on it. This morning, you gave one of those to a stranger.
+In return, the stranger gave you a cup of hot tea. Think about how odd that is. The tea is real. It
+is hot, sweet and does a job. The paper is just paper. You cannot eat it. You cannot wear it. If the
+tea seller tried to eat it, he would have a very bad afternoon.
+
+And yet he gave up real tea for it without a second thought. So did the person who sold you
+vegetables, and the auto driver, and the shop that sold you a phone charger. Nobody asked what the
+paper was made of. Nobody argued. But the real answer to why this works is far stranger than you
+expect. Because the paper was never the clever part. For most of human history, people had no money
+at all. And what they did instead explains almost everything.
+
+So, what happened? To understand it, you have to go back to the beginning of the question itself.
+Forget money for a moment. Ask something simpler. How do two people swap things? It sounds easy. You
+have something, I have something, we trade. Economists have a name for the hidden problem here. They
+call it the double coincidence of wants. It means that for a swap to work, you must want what I
+have, and I must want what you have, at the same time. Apply that rule to real life and something
+strange happens. The swap works perfectly. And then it stops working.
+
+Picture a village about 5,000 years ago. You are a farmer with a sack of wheat. Your sandals have
+fallen apart, so you walk to the cobbler. He looks at your wheat and shrugs. He has plenty of wheat.
+What he needs is a clay pot. So you walk to the potter. The potter does not want wheat either. He
+wants a goat. By sunset, you have walked across the whole village, you still have your wheat, and
+you are still barefoot. Nobody was being difficult. Nobody had made a mistake. The system was simply
+asking for too many coincidences to line up on the same afternoon.
+
+It gets worse. Even when two people do want each other's goods, they have to agree on a rate. How
+many sacks of wheat is one pair of sandals worth? Now imagine a market with 100 different goods.
+Every good needs a price in terms of every other good. That is 4,950 separate prices to remember and
+keep fair. A sack of wheat in sandals, in pots, in goats, in salt, in oil. And every one of those
+prices changes whenever the harvest does. No wonder people went looking for a shortcut.
+
+The shortcut they found was surprisingly simple. Pick one thing that almost everybody will accept,
+and swap everything through it. First you trade your wheat for that one thing. Then you trade that
+one thing for your sandals. Different societies picked different things. Some used cattle. Some used
+salt. Across India, Africa and China, people used cowrie shells, small, smooth, easy to count, and
+hard to fake. These were not coins. They were not issued by anyone. They were just things that
+enough people agreed to take. And that agreement turns out to be the whole trick.
+
+Shells and cattle had their problems, though. A cow cannot be split to buy a pair of sandals. Shells
+are bulky in large amounts. So people turned to metal, which lasts, can be divided, and packs a lot
+of value into a small weight. Around 600 BC, in what is now western Turkey, the kingdom of Lydia
+stamped lumps of metal with an official mark. The mark said, in effect, this weight has been
+checked. Among the earliest coins in India, punch-marked silver pieces, appeared roughly 2,500 years
+ago. In the 1540s, the ruler Sher Shah Suri issued a silver coin called the rupiya, an ancestor of
+the rupee you use today.
+
+Here is something that will reframe every coin you have ever held. On the Pacific island of Yap,
+people used huge stone discs as money. Some are over 3 m across and far too heavy to carry. Nobody
+could slip one into a pocket. So when a stone changed hands, it simply stayed where it was. Everyone
+on the island just agreed that it now belonged to someone else. There is a famous story that one of
+these stones fell into the sea during a voyage and sank. People still treated it as owned, because
+everybody remembered that it existed. The money was not the stone. The money was the shared memory.
+
+So, why does money beat swapping so completely? The answer is not one thing. It is three things
+happening at the same time. Money is a middleman, so you never need a lucky coincidence. Money is a
+memory, so value can wait until you need it. And money is a ruler, so every price speaks the same
+language. Take them one at a time. The first is the middleman.
+
+Go back to the farmer with the wheat. With money, the cobbler does not need wheat. He no longer
+cares what you grow. He only needs the thing everyone accepts. You sell your wheat to anyone who
+wants it, get money, and spend that money on sandals. Two swaps that had to happen together can now
+happen separately. They can happen on different days, in different places, with different people.
+Money turned one impossible meeting into two easy ones. Think of it like a bridge. You never have to
+love the bridge. You only have to cross it. Money did not win because it was special. It won because
+everybody else would take it.
+
+There is a hidden snowball inside this. Imagine two shops in a market. One accepts only goats. The
+other accepts the thing that everyone already carries. Which one gets more customers? The second,
+every time. And the more customers it gets, the more the thing it accepts is worth carrying. Each
+new person who takes it gives everyone else one more reason to take it too. Economists call this a
+network effect. Money is one of the oldest we have. A thing becomes money not because it is the best
+material, but because enough people got there first.
+
+The second is the memory. Wheat rots. Goats die. Fresh fish does not last a weekend. If your wealth
+is the thing you grew, it starts shrinking the moment you harvest it. A note in a drawer does not
+rot. A balance in your bank account does not eat grass. You can earn today and spend after six
+months, or leave it for your children. Money lets you carry value across time. It is a way of
+storing a day's work in a form that does not go bad. That is why a farmer wanted coins instead of an
+extra pile of onions.
+
+The third is the ruler. Look at how you think about prices. A cup of tea is about 15 rupees. A phone
+charger is a few hundred. A scooter is about a lakh. You never convert one into another in your
+head, because everything is priced against the same measuring stick. That is why the 4,950 prices
+from earlier collapse into just 100. One price per item, all in rupees. You can compare a bus ticket
+to a movie ticket without thinking. A ruler lets you compare things that have nothing in common.
+Money did not just solve a swapping problem. It gave a whole society a common language.
+
+Now comes the part that makes your pocket stranger than Yap. A silver coin at least contains
+something valuable. A paper note contains almost nothing. Paper money first appeared in China
+roughly a thousand years ago, during the Song dynasty. It started as receipts that merchants left
+with deposit shops, so they did not have to carry heavy strings of coins. Over time, the receipts
+themselves began to be traded. The paper was not the wealth. It was a promise that the wealth
+existed. Read an Indian banknote and you will find that same idea printed on it. A promise, signed
+by the Governor of the Reserve Bank.
+
+So why do people trust the promise? Part of the answer is habit, because everyone else does. Part is
+law, because the government declares its notes legal tender, which means courts treat them as valid
+payment. And many economists point to a third reason, taxes. The government demands that you pay
+taxes in its own money, so you need that money whether you like it or not. And so does everyone
+else. Once everyone needs it, everyone will accept it. The paper does not carry its value inside it.
+The value lives in the crowd. And a crowd can change its mind, or have it changed for them.
+
+On the evening of 8 November 2016, India's government announced that notes of 500 and 1,000 rupees
+would stop being legal tender. The paper had not changed. The ink had not faded. But the promise had
+been withdrawn, and the old notes became something you had to take to a bank. That was a very sharp
+lesson. The note was never the money. The shared agreement was. Today, that agreement lives on
+phones. India's UPI system, the instant payments network on your phone, handles billions of payments
+every month. Most of them involve no note changing hands at all. The tea seller's QR code is the
+same old story in new clothing.
+
+Now, here is the part most people do not know. Money does not need a government at all. During the
+Second World War, prisoners in some prisoner-of-war camps had no shops and no banks. They had only
+the small rations that arrived from time to time. Yet quickly, a market appeared. Cigarettes became
+the unit of price. Prisoners quoted the price of a tin of food or a haircut in cigarettes. Many
+accepted cigarettes even when they did not smoke. Nobody ordered it. A group of people who needed to
+trade simply found the one thing everybody would take. It happened with shells, with stones, with
+silver. Money is not an invention that was handed down once. It keeps being rediscovered.
+
+Every kind of money you consider normal was once strange to someone. A shell is strange. A stamped
+metal disc is strange. A rectangle of glass that holds a number is stranger still. The line between
+a valuable thing and a worthless one is not drawn by nature. It is drawn by what a crowd agrees to
+treat as valuable. That includes your salary. That includes your savings. That includes the 15
+rupees you handed over this morning. All of it is a story that millions of strangers are telling in
+the same direction at the same time.
+
+So, next time you pay for tea, notice what is really happening. You are not trading paper for
+liquid. The tea seller is not trading liquid for paper. He is trading it for the right to buy rice,
+a notebook, anything, from someone else tomorrow. And he is sure that someone will say yes. That
+certainty is the real product. Money solved a problem that kept a barefoot farmer walking in
+circles. It lets two people who will never meet help each other anyway.
+
+You are looking at a bridge between strangers. You are looking at a memory that never rots. You are
+looking at a ruler that lets a scooter and a cup of tea speak the same language. The note in your
+hand did not win because it was precious. It won because it solved the swapping problem, the waiting
+problem and the measuring problem at once. And because everyone around you agreed to believe in it.
+The tea was real. The paper was a promise. And all of us keep it.
+
+====================================================================================================
+PART 6. SCENE CARDS (122)
+====================================================================================================
+
+
+##### SECTION: Hook and reframing question  (Music cue 1, 0:00 - 1:25) #####
+
+----------------------------------------------------------------------------------------------------
+SCENE 1 | 0:00 - 0:03 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Right now, there is probably a..."
+  IMAGE PROMPT    : Close-up on the protagonist's jeans pocket, a glass phone and a folded banknote
+                    peeking out, the protagonist glancing down curiously, wearing a teal sweater
+                    with satchel, blurred morning street and scooters behind, orange accent on a
+                    chai stall awning.
+  MOTION          : Slow push-in; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : Very low street ambience bed fades in (runs to scene 8)
+  AMBIENCE        : Very low street ambience (scooters, distant chatter)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 2 | 0:03 - 0:07 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "It might be glass and metal,..."
+  IMAGE PROMPT    : Top-down on a wooden table, a glass phone on the left and a folded banknote with
+                    a tiny face on the right, a dotted question mark between them, soft cream
+                    shadows, teal accent on the phone's edge.
+  MOTION          : Slow pan right; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low street ambience (scooters, distant chatter)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 3 | 0:07 - 0:12 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "with a face printed on it...."
+  IMAGE PROMPT    : Medium shot, the protagonist in a teal sweater handing a banknote across a
+                    counter to a smiling tea seller in an apron, sunny street behind, hanging
+                    biscuit jars, scooters parked outside, orange accent on the steel kettle.
+  MOTION          : Slow pull-out; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low street ambience (scooters, distant chatter)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 4 | 0:12 - 0:15 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "In return, the stranger gave you..."
+  IMAGE PROMPT    : Close-up on the tea seller's hands passing a steaming glass of tea to the
+                    protagonist's waiting hands, curls of steam, tiled stall counter, small saucer
+                    of biscuits, soft morning light across the counter, warm yellow accent on the
+                    tea.
+  MOTION          : Push-in on detail; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low street ambience (scooters, distant chatter)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 5 | 0:15 - 0:18 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Think about how odd that is...."
+  IMAGE PROMPT    : Medium shot, the protagonist sipping tea with one raised eyebrow, a thought
+                    bubble above showing a banknote with a question mark, small stick figures
+                    queuing behind at the stall, teal sweater, orange accent on the glass.
+  MOTION          : Slow push-in; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low street ambience (scooters, distant chatter)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 6 | 0:18 - 0:22 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "It is hot, sweet and does..."
+  IMAGE PROMPT    : Split screen, left a steaming glass of tea with a tiny smiling sun face, right a
+                    flat blank banknote looking plain, thick dividing line, cream background, orange
+                    accent on the tea, labels in block capitals.
+  MOTION          : Mask wipe reveal (right panel); hard cut
+  ON-SCREEN TEXT  : TEA / PAPER
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low street ambience (scooters, distant chatter)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 7 | 0:22 - 0:27 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "You cannot eat it. You cannot..."
+  IMAGE PROMPT    : Medium shot, the protagonist with a deadpan face holding a banknote beside his
+                    mouth, then the same note pinned to his chest like a shirt, each with a crossed-
+                    out thought bubble, plain cream background, red accent on the crosses.
+  MOTION          : Static hold; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low street ambience (scooters, distant chatter)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 8 | 0:27 - 0:33 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "he would have a very bad..."
+  IMAGE PROMPT    : Medium shot, the tea seller with a pained face holding a crumpled banknote and a
+                    sweat drop, a small inset panel showing him calmly handing tea to the
+                    protagonist, stall behind, orange accent on the kettle.
+  MOTION          : Slow pan left; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low street ambience (scooters, distant chatter)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 9 | 0:33 - 0:36 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "So did the person who sold..."
+  IMAGE PROMPT    : Medium-wide shot, a vegetable seller behind a cart of tomatoes and spinach
+                    taking a banknote from the protagonist, a yellow-roofed auto-rickshaw driver
+                    waiting beside, busy lane, green accent on the vegetables.
+  MOTION          : Slow pan right; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 10 | 0:36 - 0:42 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "and the shop that sold you..."
+  IMAGE PROMPT    : Top-down view of a crowded lane, small stick figures each handing banknotes to
+                    different sellers, a phone charger stall in the corner, calm faces and no
+                    arguments, arrows pointing to the notes, blue accent on the stall roof.
+  MOTION          : Slow pull-out; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 11 | 0:42 - 0:46 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "But the real answer to why..."
+  IMAGE PROMPT    : Close-up of the protagonist squinting through a giant magnifying glass at a
+                    banknote, tiny question marks floating around the paper, the note's tiny round
+                    face looking back, cream background, teal accent on the glass rim.
+  MOTION          : Push-in on detail; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 12 | 0:46 - 0:52 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Because the paper was never the..."
+  IMAGE PROMPT    : Close-up of a plain banknote centred under a soft spotlight circle, a small
+                    lightbulb above it crossed out with a big red X, a faded long timeline arrow
+                    stretching left behind it, deadpan mood, orange accent on the X.
+  MOTION          : Static hold; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 13 | 0:52 - 0:55 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "And what they did instead explains..."
+  IMAGE PROMPT    : Wide shot, a long parchment-coloured timeline strip unrolling across the frame,
+                    small stick figures in plain tunics swapping objects, the protagonist peering at
+                    it, a big hand-drawn question mark hanging above, orange accent on the question
+                    mark.
+  MOTION          : Slow pan left; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : Soft ding on the reveal
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 14 | 0:55 - 0:59 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "To understand it, you have to..."
+  IMAGE PROMPT    : Wide shot, the protagonist walking backwards along a winding dirt path toward a
+                    small signpost, hills in the distance, a dotted footprint trail behind, curious
+                    expression, green accent on the hills.
+  MOTION          : Slow push-in; dip to cream 0.5 s
+  ON-SCREEN TEXT  : THE QUESTION
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 15 | 0:59 - 1:04 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Forget money for a moment. Ask..."
+  IMAGE PROMPT    : Medium shot, two stick figures facing each other, one holding a mango and one
+                    holding a hat, a double-headed arrow between them, the protagonist watching with
+                    chin on hand, cream background, teal accent on the arrow.
+  MOTION          : Slow pan right; hard cut
+  ON-SCREEN TEXT  : HOW DO TWO SWAP?
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 16 | 1:04 - 1:07 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "It sounds easy. You have something,..."
+  IMAGE PROMPT    : Close-up of two hands exchanging a mango and a hat mid-air, a small sparkle
+                    between them, a green tick drawn above, plain cream background, orange accent on
+                    the mango.
+  MOTION          : Push-in on detail; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 17 | 1:07 - 1:12 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Economists have a name for the..."
+  IMAGE PROMPT    : Diagram, two overlapping circles like a Venn chart, left circle with a hat icon,
+                    right circle with a mango icon, a gold star in the overlap, hand-drawn arrows
+                    pointing to the star, cream paper background, orange accent on the star.
+  MOTION          : Mask wipe reveal; hard cut
+  ON-SCREEN TEXT  : DOUBLE COINCIDENCE OF WANTS
+  SOUND EFFECT    : Marker scribble on the label
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 18 | 1:12 - 1:20 | HOLD 8 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "It means that for a swap..."
+  IMAGE PROMPT    : Diagram, three checkbox rows on cream paper appearing one by one, each with a
+                    tiny stick figure icon and a green tick, the last row showing a small clock,
+                    hand-drawn style, orange accent on the clock.
+  MOTION          : Draw-on, left to right; hard cut
+  ON-SCREEN TEXT  : YOU WANT MINE / I WANT YOURS / SAME TIME
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 19 | 1:20 - 1:25 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Apply that rule to real life..."
+  IMAGE PROMPT    : Split screen, left a mango-for-hat swap with a green tick, right the same swap
+                    with a jagged crack through it and an alarmed shrug, dividing line down the
+                    middle, cream background, orange accent on the crack.
+  MOTION          : Quick shake 0.3 s on the right panel; hard cut
+  ON-SCREEN TEXT  : WORKS / STOPS
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 1 - Curious, light (Minimal piano, soft plucked strings, faint electronic
+                    pulse), 92 BPM, -22 dB
+
+
+##### SECTION: Barter story, price problem, shortcut  (Music cue 2, 1:25 - 2:53) #####
+
+----------------------------------------------------------------------------------------------------
+SCENE 20 | 1:25 - 1:30 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Picture a village about 5,000 years..."
+  IMAGE PROMPT    : Wide shot of a tiny ancient village of round mud huts at sunrise, the
+                    protagonist as a farmer in a plain brown tunic with a sack of wheat on his back,
+                    hens on dirt paths, hazy blue hills, golden accent on the wheat sack.
+  MOTION          : Slow pull-out; dip to cream 0.5 s
+  ON-SCREEN TEXT  : 5,000 YEARS AGO
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 21 | 1:30 - 1:33 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Your sandals have fallen apart, so..."
+  IMAGE PROMPT    : Medium shot, the protagonist looking down at ragged sandals with straps hanging
+                    and one toe poking out, a sad-comic frown, dusty path, a cobbler's workshop sign
+                    with a drawn sandal behind, orange accent on the broken sandal.
+  MOTION          : Slow push-in; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low village ambience (hens, distant chatter)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 22 | 1:33 - 1:37 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "He looks at your wheat and..."
+  IMAGE PROMPT    : Medium shot, the cobbler behind a bench shrugging with open palms, the
+                    protagonist offering his sack of wheat, shelves piled with the cobbler's own
+                    wheat sacks, a thought bubble showing a clay pot, golden accent on the wheat.
+  MOTION          : Slow pan left; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low village ambience (hens, distant chatter)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 23 | 1:37 - 1:41 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "What he needs is a clay..."
+  IMAGE PROMPT    : Wide shot, the protagonist trudging along a village lane toward a potter's yard
+                    of stacked clay pots, dust puffs behind his feet, pot-shaped thought bubble
+                    above, hills behind, brown accent on the pots.
+  MOTION          : Slow pan right; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low village ambience (hens, distant chatter)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 24 | 1:41 - 1:44 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "The potter does not want wheat..."
+  IMAGE PROMPT    : Medium shot, the potter shaking his head at the wheat sack while pointing at a
+                    smiling goat tied nearby, the protagonist's jaw dropping, potter's wheel and wet
+                    clay beside, dust cloud, orange accent on the goat's collar.
+  MOTION          : Static hold; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low village ambience (hens, distant chatter)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 25 | 1:44 - 1:50 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "By sunset, you have walked across..."
+  IMAGE PROMPT    : Wide shot at sunset, the protagonist slumped on a stone bench with a tired
+                    expression, barefoot with the wheat sack beside him, a dotted looping route
+                    drawn over the village behind him, warm orange sky.
+  MOTION          : Slow pull-out; hard cut
+  ON-SCREEN TEXT  : STILL BAREFOOT
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low village ambience (hens, distant chatter)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 26 | 1:50 - 1:57 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Nobody was being difficult. Nobody had..."
+  IMAGE PROMPT    : Top-down diagram, five small icons (wheat, sandal, pot, goat, clock) scattered
+                    on cream paper joined by tangled dotted arrows that do not meet, a tiny stick
+                    figure scratching his head, orange accent on the clock.
+  MOTION          : Draw-on, left to right; hard cut
+  ON-SCREEN TEXT  : TOO MANY COINCIDENCES
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 27 | 1:57 - 2:03 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "It gets worse. Even when two..."
+  IMAGE PROMPT    : Medium shot, two traders at a small table face to face, one holding a sandal,
+                    the other beside a pile of wheat sacks, both arguing with raised hands and
+                    little scribble sparks between them, tiny question marks, orange accent on the
+                    sparks.
+  MOTION          : Slow push-in; dip to cream 0.5 s
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 28 | 2:03 - 2:06 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "How many sacks of wheat is..."
+  IMAGE PROMPT    : Close-up on a simple balance scale, one sandal on the left pan and a wobbly
+                    stack of wheat sacks on the right, scale tipping uncertainly, big question mark
+                    above, cream background, orange accent on the sandal.
+  MOTION          : Push-in on detail; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 29 | 2:06 - 2:12 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Now imagine a market with 100..."
+  IMAGE PROMPT    : Diagram, a neat 10-by-10 grid of 100 tiny goods icons (shirts, pots, mangoes,
+                    goats) on cream paper, the protagonist small beside it for scale, teal accent on
+                    one highlighted icon.
+  MOTION          : Slow push-in; hard cut
+  ON-SCREEN TEXT  : 100 GOODS
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 30 | 2:12 - 2:19 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "That is 4,950 separate prices to..."
+  IMAGE PROMPT    : Diagram, the 10-by-10 grid now covered by a dense web of thin lines joining
+                    every icon to every other, a big number tag at the centre, the protagonist
+                    overwhelmed in the corner, red accent on the web.
+  MOTION          : Draw-on, left to right; hard cut
+  ON-SCREEN TEXT  : 4,950 PRICES
+  SOUND EFFECT    : Soft whoosh on the draw-on
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 31 | 2:19 - 2:25 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "And every one of those prices..."
+  IMAGE PROMPT    : Medium shot, the protagonist at a desk buried in notebooks and sticky notes of
+                    crossed-out prices, a harvest basket on the floor dropping fruit, exhausted
+                    face, a faint lightbulb above his head, orange accent on the basket.
+  MOTION          : Slow pull-out; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 32 | 2:25 - 2:30 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "The shortcut they found was surprisingly..."
+  IMAGE PROMPT    : Medium shot, the protagonist at a fork in a dusty road pointing excitedly at a
+                    sparkling straight shortcut path marked with a golden arrow while the old
+                    winding path loops away behind him, bright lightbulb above his head, orange
+                    accent on the arrow.
+  MOTION          : Slow pan left; dip to cream 0.5 s
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 33 | 2:30 - 2:36 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "First you trade your wheat for..."
+  IMAGE PROMPT    : Diagram, a flow chart on cream paper, a wheat sack icon at left, an arrow to a
+                    glowing circle in the middle, a second arrow to a sandal icon at right, tiny
+                    stick figures at each stop, teal accent on the circle.
+  MOTION          : Draw-on, left to right; hard cut
+  ON-SCREEN TEXT  : ONE THING IN BETWEEN
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 34 | 2:36 - 2:39 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Different societies picked different things. Some used..."
+  IMAGE PROMPT    : Three-panel split screen showing a calm cow, a sack of white salt with a scoop,
+                    and a heap of small white shells, each panel in a different earthy background
+                    colour, thin dividing lines, orange accent on the salt.
+  MOTION          : Mask wipe reveal; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 35 | 2:39 - 2:44 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Across India, Africa and China, people..."
+  IMAGE PROMPT    : Close-up on a hand-drawn pile of cowrie shells with smooth ridges on a cloth,
+                    three small outlines of India, Africa and China sketched above with dotted lines
+                    down to the shells, cream background, orange accent on one shell.
+  MOTION          : Push-in on detail; hard cut
+  ON-SCREEN TEXT  : COWRIE SHELLS
+  SOUND EFFECT    : Soft shell rattle
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 36 | 2:44 - 2:47 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "These were not coins. They were..."
+  IMAGE PROMPT    : Medium shot, an official stick figure holding a stamp stands with arms crossed
+                    looking away, an empty table and unstamped shells scattered before him, a speech
+                    bubble with a crossed-out stamp, deadpan mood, cream background, orange accent
+                    on the stamp.
+  MOTION          : Static hold; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 37 | 2:47 - 2:53 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "They were just things that enough..."
+  IMAGE PROMPT    : Wide shot of a bustling market of small stick figures all nodding and handing
+                    over shells in a smooth wave across the frame, the protagonist in the middle
+                    giving a thumbs-up, thought bubble with a handshake, warm sunlit colours, orange
+                    accent on the handshake.
+  MOTION          : Slow pan right; hard cut
+  ON-SCREEN TEXT  : AGREEMENT
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 2 - Wry, bouncy (Pizzicato strings, marimba, light shaker), 100 BPM, -22 dB
+
+
+##### SECTION: Coins, Lydia, India, Yap stones  (Music cue 3, 2:53 - 4:01) #####
+
+----------------------------------------------------------------------------------------------------
+SCENE 38 | 2:53 - 2:59 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Shells and cattle had their problems,..."
+  IMAGE PROMPT    : Medium shot, the protagonist trying to lead a large cow toward a sandal stall
+                    while the cobbler holds a tiny sandal and shrugs, a dotted line cutting the cow
+                    in half with a red cross, comic confusion, dusty street, orange accent on the
+                    cow's bell.
+  MOTION          : Slow push-in; dip to cream 0.5 s
+  ON-SCREEN TEXT  : COW: NO CHANGE
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 3 - Warm, period flavour (Lute, harp, soft frame drum, low flute), 90 BPM,
+                    -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 39 | 2:59 - 3:07 | HOLD 8 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Shells are bulky in large amounts...."
+  IMAGE PROMPT    : Split screen, left a heavy cart overloaded with sacks of shells and a worried
+                    driver, right a tiny pouch of shiny metal discs weighing nothing in an open
+                    hand, thin dividing line, cream background, orange accent on the discs.
+  MOTION          : Slow pan left; hard cut
+  ON-SCREEN TEXT  : SHELLS / METAL
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 3 - Warm, period flavour (Lute, harp, soft frame drum, low flute), 90 BPM,
+                    -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 40 | 3:07 - 3:14 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Around 600 BC, in what is..."
+  IMAGE PROMPT    : Close-up of a hand pressing a small stamp onto a glowing metal lump on an anvil,
+                    a tiny mark appearing on the disc, sparks flying, a small hammer beside,
+                    workshop interior in cream, orange accent on the glowing metal.
+  MOTION          : Push-in on detail; hard cut
+  ON-SCREEN TEXT  : LYDIA, 600 BC
+  SOUND EFFECT    : Coin clink on "stamped"
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 3 - Warm, period flavour (Lute, harp, soft frame drum, low flute), 90 BPM,
+                    -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 41 | 3:14 - 3:17 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "The mark said, in effect, this..."
+  IMAGE PROMPT    : Medium shot, a stick figure inspector in a plain robe beside a level balance
+                    scale, a metal disc on one pan and a small weight on the other, a green tick
+                    above, market stalls behind, orange accent on the tick.
+  MOTION          : Slow push-in; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 3 - Warm, period flavour (Lute, harp, soft frame drum, low flute), 90 BPM,
+                    -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 42 | 3:17 - 3:21 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Among the earliest coins in India,..."
+  IMAGE PROMPT    : Medium shot, two small stick figures in simple cloth sitting on a market mat
+                    comparing a thin silver coin with small punched symbols held up to the light, a
+                    sketched map of India beside them, orange accent on one punched symbol.
+  MOTION          : Slow pan right; 0.3 s dissolve
+  ON-SCREEN TEXT  : INDIA, 2,500 YEARS AGO
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 3 - Warm, period flavour (Lute, harp, soft frame drum, low flute), 90 BPM,
+                    -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 43 | 3:21 - 3:27 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "In the 1540s, the ruler Sher..."
+  IMAGE PROMPT    : Medium shot, a stick figure ruler in a turban on a plain throne holding up a
+                    round silver coin, two tiny courtiers bowing, a small scroll at his feet, warm
+                    palace colours, orange accent on the coin.
+  MOTION          : Slow pan left; 0.3 s dissolve
+  ON-SCREEN TEXT  : SHER SHAH SURI, 1540s
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 3 - Warm, period flavour (Lute, harp, soft frame drum, low flute), 90 BPM,
+                    -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 44 | 3:27 - 3:31 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Here is something that will reframe..."
+  IMAGE PROMPT    : Medium shot, the protagonist in a teal sweater holding one coin up to his eye
+                    like a monocle with a raised eyebrow, a small lightbulb above his head, a tray
+                    of coins on a table, orange accent on the coin.
+  MOTION          : Slow push-in; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 3 - Warm, period flavour (Lute, harp, soft frame drum, low flute), 90 BPM,
+                    -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 45 | 3:31 - 3:35 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "On the Pacific island of Yap,..."
+  IMAGE PROMPT    : Wide shot, a sunny tropical beach with palm trees and turquoise water, huge
+                    round stone discs with central holes leaning against a thatched hut, tiny stick
+                    figures strolling past, orange accent on the nearest stone disc.
+  MOTION          : Slow pull-out; 0.3 s dissolve
+  ON-SCREEN TEXT  : YAP, PACIFIC OCEAN
+  SOUND EFFECT    : Soft waves ambience, very low (runs to scene 49)
+  AMBIENCE        : Very low sea waves ambience
+  MUSIC           : Cue 3 - Warm, period flavour (Lute, harp, soft frame drum, low flute), 90 BPM,
+                    -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 46 | 3:35 - 3:40 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Some are over 3 m across..."
+  IMAGE PROMPT    : Medium shot, the protagonist beside a stone disc twice his height, craning his
+                    neck, a small thought bubble showing a jeans pocket with a red cross, a vertical
+                    measuring arrow beside the stone, orange accent on the arrow.
+  MOTION          : Slow pan right; hard cut
+  ON-SCREEN TEXT  : OVER 3 M ACROSS
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low sea waves ambience
+  MUSIC           : Cue 3 - Warm, period flavour (Lute, harp, soft frame drum, low flute), 90 BPM,
+                    -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 47 | 3:40 - 3:47 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "So when a stone changed hands,..."
+  IMAGE PROMPT    : Wide shot, two stick figures shaking hands in front of a giant stone disc that
+                    stays put, a dotted arrow drawn from the left figure's thought bubble over to
+                    the right figure, calm island setting, orange accent on the dotted arrow.
+  MOTION          : Draw-on, left to right; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low sea waves ambience
+  MUSIC           : Cue 3 - Warm, period flavour (Lute, harp, soft frame drum, low flute), 90 BPM,
+                    -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 48 | 3:47 - 3:53 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "There is a famous story that..."
+  IMAGE PROMPT    : Wide shot, a small wooden outrigger boat at sea with a stone disc sliding off
+                    its side toward the waves, two sailors waving their arms in alarm, rolling blue
+                    waves, orange accent on the falling stone.
+  MOTION          : Slow pan left; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low sea waves ambience
+  MUSIC           : Cue 3 - Warm, period flavour (Lute, harp, soft frame drum, low flute), 90 BPM,
+                    -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 49 | 3:53 - 4:01 | HOLD 8 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "People still treated it as owned,..."
+  IMAGE PROMPT    : Medium shot, stick figures sitting in a circle on a beach sharing one big
+                    thought bubble holding the same stone disc, the real stone drawn faintly on the
+                    seabed far below them, sunset colours, orange accent on the thought bubble.
+  MOTION          : Slow push-in; hard cut
+  ON-SCREEN TEXT  : THE SHARED MEMORY
+  SOUND EFFECT    : Soft ding on "shared memory"; waves ambience ends
+  AMBIENCE        : Very low sea waves ambience
+  MUSIC           : Cue 3 - Warm, period flavour (Lute, harp, soft frame drum, low flute), 90 BPM,
+                    -22 dB
+
+
+##### SECTION: The stack: middleman, memory, ruler  (Music cue 4, 4:01 - 6:29) #####
+
+----------------------------------------------------------------------------------------------------
+SCENE 50 | 4:01 - 4:06 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "So, why does money beat swapping..."
+  IMAGE PROMPT    : Medium shot, a cartoon boxing ring where a big coin wearing gloves faces a small
+                    wobbling handshake icon, a tiny referee stick figure between them, the
+                    protagonist cheering in the front row in a teal sweater, orange accent on the
+                    gloves.
+  MOTION          : Slow pull-out; dip to cream 0.5 s
+  ON-SCREEN TEXT  : MONEY VS SWAPPING
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 51 | 4:06 - 4:09 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "It is three things happening at..."
+  IMAGE PROMPT    : Diagram, cream paper with three empty circles in a row joined by arrows, a
+                    stopwatch icon above them, the protagonist pointing at the circles with a
+                    marker, hand-drawn style, orange accent on the stopwatch.
+  MOTION          : Draw-on, left to right; hard cut
+  ON-SCREEN TEXT  : THREE THINGS, AT ONCE
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 52 | 4:09 - 4:12 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Money is a middleman, so you..."
+  IMAGE PROMPT    : Diagram, cream card with two stick figures on opposite cliffs joined by a small
+                    bridge with a coin icon in its centre, a tiny crossed-out question mark above
+                    them, orange accent on the coin.
+  MOTION          : Static hold; hard cut
+  ON-SCREEN TEXT  : 1. THE MIDDLEMAN
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 53 | 4:12 - 4:16 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Money is a memory, so value..."
+  IMAGE PROMPT    : Diagram, cream card with a glass jar holding a gold coin and a small calendar
+                    page beside it, a clock icon with a calm face on the other side, orange accent
+                    on the coin.
+  MOTION          : Push-in on detail; hard cut
+  ON-SCREEN TEXT  : 2. THE MEMORY
+  SOUND EFFECT    : Marker scribble on the label
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 54 | 4:16 - 4:19 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "And money is a ruler, so..."
+  IMAGE PROMPT    : Diagram, cream card with a long wooden ruler across the frame, a small tea
+                    glass, a scooter and a phone charger standing along its marks, orange accent on
+                    the ruler's centre mark.
+  MOTION          : Draw-on, left to right; hard cut
+  ON-SCREEN TEXT  : 3. THE RULER
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 55 | 4:19 - 4:22 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Take them one at a time...."
+  IMAGE PROMPT    : Medium shot, the protagonist in a teal sweater holding up one finger with a calm
+                    smile, three numbered stepping stones across a stream behind him with the first
+                    one glowing, bright street colours, orange accent on the glowing stone.
+  MOTION          : Slow pan right; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 56 | 4:22 - 4:25 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Go back to the farmer with..."
+  IMAGE PROMPT    : Medium shot, the protagonist as a farmer in a plain brown tunic carrying a sack
+                    of wheat down a village lane, hens at his feet, a dotted flashback outline
+                    around the frame, orange accent on the wheat sack.
+  MOTION          : Slow pan left; dip to cream 0.5 s
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 57 | 4:25 - 4:29 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "With money, the cobbler does not..."
+  IMAGE PROMPT    : Medium shot, the cobbler behind his bench happily holding a coin and ignoring
+                    the wheat sack, a thought bubble above him with a crossed-out wheat icon, the
+                    protagonist as a farmer smiling, orange accent on the coin.
+  MOTION          : Slow push-in; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 58 | 4:29 - 4:32 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "He only needs the thing everyone..."
+  IMAGE PROMPT    : Close-up on a hand holding one shiny coin with a tiny smiley face, a crowd of
+                    small stick figures behind it all pointing and nodding, plain cream background,
+                    orange accent on the coin.
+  MOTION          : Static hold; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 59 | 4:32 - 4:37 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "You sell your wheat to anyone..."
+  IMAGE PROMPT    : Wide shot, the protagonist as a farmer handing a wheat sack to a market vendor
+                    and receiving a coin, a small inset showing him buying sandals from the cobbler
+                    with that coin, stalls behind, orange accent on the coin.
+  MOTION          : Slow pan right; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 60 | 4:37 - 4:43 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Two swaps that had to happen..."
+  IMAGE PROMPT    : Diagram, two swap arrows glued together being pulled apart by two hands on cream
+                    paper, one calendar page on the left and a different calendar page far on the
+                    right with a gap between, orange accent on the gap.
+  MOTION          : Draw-on, left to right; hard cut
+  ON-SCREEN TEXT  : DIFFERENT DAYS, PLACES, PEOPLE
+  SOUND EFFECT    : Soft whoosh on the draw-on
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 61 | 4:43 - 4:46 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Money turned one impossible meeting into..."
+  IMAGE PROMPT    : Split screen, left two stick figures on opposite cliffs reaching toward each
+                    other across a wide gap with a red question mark, right the same two meeting
+                    calmly over two small stepping stones, thin dividing line, orange accent on the
+                    stones.
+  MOTION          : Mask wipe reveal; hard cut
+  ON-SCREEN TEXT  : 1 HARD / 2 EASY
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 62 | 4:46 - 4:51 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Think of it like a bridge...."
+  IMAGE PROMPT    : Wide shot, the protagonist in a teal sweater strolling across a sturdy wooden
+                    bridge over a river toward a sunny town, not looking at the bridge at all, a
+                    small thought bubble with a green tick, orange accent on the bridge rail.
+  MOTION          : Slow pan left; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 63 | 4:51 - 4:56 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Money did not win because it..."
+  IMAGE PROMPT    : Medium shot, the protagonist grinning and holding up a coin while a crowd of
+                    small stick figures behind him all hold up coins too, bunting overhead, bright
+                    market colours, orange accent on the coins.
+  MOTION          : Slow pull-out; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 64 | 4:56 - 5:00 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "There is a hidden snowball inside..."
+  IMAGE PROMPT    : Wide shot, a snowy hill where a small snowball starts rolling down toward two
+                    tiny market stalls at the bottom, the protagonist watching with wide curious
+                    eyes, cold blue and white palette, orange accent on the stall awnings.
+  MOTION          : Slow push-in; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 65 | 5:00 - 5:04 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "One accepts only goats. The other..."
+  IMAGE PROMPT    : Split screen, left a shop with a goat tied outside and a lonely shopkeeper,
+                    right a shop with a queue of stick figures holding coins, thin dividing line,
+                    cream background, orange accent on the coins.
+  MOTION          : Mask wipe reveal; hard cut
+  ON-SCREEN TEXT  : GOATS ONLY / COINS OK
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 66 | 5:04 - 5:11 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Which one gets more customers? The..."
+  IMAGE PROMPT    : Medium shot, a long queue of cheerful stick figures stretching from the coin
+                    shop out of frame while the goat shop beside it sits empty with a bored seller,
+                    a green tick over the queue, orange accent on the tick.
+  MOTION          : Slow pan right; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 67 | 5:11 - 5:16 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Each new person who takes it..."
+  IMAGE PROMPT    : Diagram, a chain of stick figures on cream paper, each new person adding a small
+                    plus sign above one coin icon that grows bigger with every figure, arrows
+                    linking them, orange accent on the biggest coin.
+  MOTION          : Push-in on detail; hard cut
+  ON-SCREEN TEXT  : MORE PEOPLE, MORE REASONS
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 68 | 5:16 - 5:25 | HOLD 9 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Economists call this a network effect...."
+  IMAGE PROMPT    : Diagram, a web of small stick figures joined by lines on cream paper that fills
+                    in around one plain pebble in the centre glowing like treasure, a crossed-out
+                    gold bar icon in the corner, orange accent on the pebble.
+  MOTION          : Draw-on, left to right; hard cut
+  ON-SCREEN TEXT  : NETWORK EFFECT
+  SOUND EFFECT    : Soft whoosh on the draw-on
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 69 | 5:25 - 5:30 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "The second is the memory. Wheat..."
+  IMAGE PROMPT    : Medium shot, a table holding a wheat sack with green spots, a goat lying asleep
+                    under a tiny hourglass, and a fish giving off stink lines, the protagonist in a
+                    teal sweater pinching his nose, orange accent on the hourglass.
+  MOTION          : Slow push-in; dip to cream 0.5 s
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 70 | 5:30 - 5:35 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "If your wealth is the thing..."
+  IMAGE PROMPT    : Diagram, a three-stage strip on cream paper showing a big pile of fruit
+                    shrinking into a small pile and then one brown core, a farmer stick figure
+                    looking sadder at each stage, small clock icons between stages, orange accent on
+                    the fruit.
+  MOTION          : Draw-on, left to right; hard cut
+  ON-SCREEN TEXT  : SHRINKING WEALTH
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 71 | 5:35 - 5:40 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "A note in a drawer does..."
+  IMAGE PROMPT    : Close-up on an open wooden drawer with a folded banknote with a tiny sleeping
+                    face inside, a glass phone beside it showing a bank balance bubble, a small
+                    grazing goat in the corner with a red cross, orange accent on the banknote.
+  MOTION          : Push-in on detail; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 72 | 5:40 - 5:45 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "You can earn today and spend..."
+  IMAGE PROMPT    : Wide shot, the protagonist earning coins at a desk on the left, a calendar page
+                    showing six months in the middle with a sleeping banknote, and the same
+                    protagonist shopping happily at a market on the right, orange accent on the
+                    calendar.
+  MOTION          : Slow pan left; hard cut
+  ON-SCREEN TEXT  : EARN TODAY / SPEND LATER
+  SOUND EFFECT    : Paper rustle on the banknote
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 73 | 5:45 - 5:52 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Money lets you carry value across..."
+  IMAGE PROMPT    : Medium shot, the protagonist in a teal sweater sealing a glowing sun and hammer
+                    icon, a day's work, into a small sturdy jar with a clock on it, shelves of
+                    identical jars behind him, a satisfied smile, orange accent on the glowing sun.
+  MOTION          : Slow pull-out; hard cut
+  ON-SCREEN TEXT  : A DAY'S WORK, STORED
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 74 | 5:52 - 5:56 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "That is why a farmer wanted..."
+  IMAGE PROMPT    : Medium shot, the protagonist as a farmer in a brown tunic choosing a small bag
+                    of coins over a giant pile of onions with tiny stink lines, an onion with a sad
+                    face in the corner, market stall behind, orange accent on the coin bag.
+  MOTION          : Static hold; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 75 | 5:56 - 6:00 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "The third is the ruler. Look..."
+  IMAGE PROMPT    : Medium shot, the protagonist in a teal sweater holding a giant wooden ruler like
+                    a walking staff beside a street stall of lined-up goods, a thoughtful look,
+                    bright street colours, orange accent on the ruler's end.
+  MOTION          : Slow pan right; dip to cream 0.5 s
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 76 | 6:00 - 6:06 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "A cup of tea is about..."
+  IMAGE PROMPT    : Medium shot, three blank price tags hanging from a clothesline above a busy
+                    street, each beside a steaming tea glass, a phone charger and a scooter, the
+                    protagonist pointing at them, orange accent on the tea glass.
+  MOTION          : Slow pan left; hard cut
+  ON-SCREEN TEXT  : TEA: ABOUT 15 RUPEES
+  SOUND EFFECT    : Cash-register ding on "15 rupees"
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 77 | 6:06 - 6:11 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "You never convert one into another..."
+  IMAGE PROMPT    : Close-up on the protagonist's head with a thought bubble where a tiny tea glass
+                    and a scooter sit on the same ruler with no converting arrows, a crossed-out
+                    calculator in the corner, calm expression, orange accent on the ruler.
+  MOTION          : Push-in on detail; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 78 | 6:11 - 6:17 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "That is why the 4,950 prices..."
+  IMAGE PROMPT    : Diagram, the dense web of price lines from earlier collapsing like tangled
+                    string into one short tidy column of 100 price tags on cream paper, a tiny stick
+                    figure sighing with relief, orange accent on the tags.
+  MOTION          : Mask wipe reveal; hard cut
+  ON-SCREEN TEXT  : 4,950 PRICES BECOME 100
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 79 | 6:17 - 6:24 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "You can compare a bus ticket..."
+  IMAGE PROMPT    : Medium shot, a stick figure holding a bus ticket in one hand and a movie ticket
+                    in the other like a balanced scale, a ruler drawn beneath linking both, a bus
+                    and a popcorn bucket drawn beside, orange accent on the ruler.
+  MOTION          : Slow pan right; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+----------------------------------------------------------------------------------------------------
+SCENE 80 | 6:24 - 6:29 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Money did not just solve a..."
+  IMAGE PROMPT    : Wide shot, a crowd of small stick figures at a market all talking in speech
+                    bubbles that contain the same coin symbol, the tea seller, the cobbler and the
+                    protagonist among them, warm bright colours, orange accent on the coin symbols.
+  MOTION          : Slow pull-out; hard cut
+  ON-SCREEN TEXT  : A COMMON LANGUAGE
+  SOUND EFFECT    : Soft ding on "common language"
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 4 - Neutral, steady (Piano, plucked strings, soft electronic pulse), 96 BPM,
+                    -22 dB (duck 3 dB on key lines)
+
+
+##### SECTION: Paper money, trust, demonetisation, camps, mirror  (Music cue 5, 6:29 - 9:09) #####
+
+----------------------------------------------------------------------------------------------------
+SCENE 81 | 6:29 - 6:36 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Now comes the part that makes..."
+  IMAGE PROMPT    : Split screen, left a heavy silver coin with a tiny sparkle sinking one pan of a
+                    scale, right a thin paper note floating light on the other pan, tiny deadpan
+                    faces, thin dividing line, cream background, orange accent on the coin.
+  MOTION          : Mask wipe reveal; dip to cream 0.5 s
+  ON-SCREEN TEXT  : COIN / PAPER NOTE
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 82 | 6:36 - 6:41 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Paper money first appeared in China..."
+  IMAGE PROMPT    : Wide shot, an ancient Chinese market street with curved-roof shops, small stick
+                    figures in long robes carrying thin paper slips, a sketched map of China in the
+                    corner with a dotted line to the street, warm paper tones, orange accent on the
+                    roofs.
+  MOTION          : Slow pan right; 0.3 s dissolve
+  ON-SCREEN TEXT  : SONG DYNASTY, CHINA
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 83 | 6:41 - 6:47 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "It started as receipts that merchants..."
+  IMAGE PROMPT    : Medium shot, a merchant stick figure handing a heavy string of square-holed
+                    coins to a deposit-shop clerk who hands back a thin paper receipt, stacked coin
+                    strings behind the counter, happy faces, orange accent on the receipt.
+  MOTION          : Slow push-in; hard cut
+  ON-SCREEN TEXT  : COINS IN, RECEIPT OUT
+  SOUND EFFECT    : Paper rustle on "receipts"
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 84 | 6:47 - 6:54 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Over time, the receipts themselves began..."
+  IMAGE PROMPT    : Close-up on a single paper receipt standing on a table, a speech bubble rising
+                    from it showing a faraway glowing treasure chest, hands passing it along from
+                    both sides, thoughtful mood, cream background, orange accent on the chest.
+  MOTION          : Push-in on detail; hard cut
+  ON-SCREEN TEXT  : PAPER = A PROMISE
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 85 | 6:54 - 7:01 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Read an Indian banknote and you..."
+  IMAGE PROMPT    : Close-up on a generic cream-green banknote with a tiny round face, the
+                    protagonist peering through a magnifying glass at its printed promise line and a
+                    small signature, curious squint, cream background, orange accent on the
+                    signature.
+  MOTION          : Slow pull-out; hard cut
+  ON-SCREEN TEXT  : RESERVE BANK OF INDIA
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 86 | 7:01 - 7:06 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "So, why do people trust the..."
+  IMAGE PROMPT    : Medium shot, the protagonist with a hand on his chin facing a row of small stick
+                    figures all holding up banknotes and nodding, a big question mark over his head,
+                    bright street colours, orange accent on the question mark.
+  MOTION          : Slow pan left; hard cut
+  ON-SCREEN TEXT  : WHY TRUST IT?
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 87 | 7:06 - 7:11 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Part is law, because the government..."
+  IMAGE PROMPT    : Medium shot, a stick figure official stamping a large document marked with a
+                    coin icon, a judge figure behind a desk with a small hammer nodding approval, a
+                    green tick over a banknote, orange accent on the stamp.
+  MOTION          : Slow pan right; hard cut
+  ON-SCREEN TEXT  : LEGAL TENDER
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 88 | 7:11 - 7:14 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "And many economists point to a..."
+  IMAGE PROMPT    : Close-up on a chalkboard, a stick figure economist in round glasses pointing at
+                    a big circled tax form icon beside a coin, other two reasons faded behind it,
+                    cream and green board colours, orange accent on the tax form.
+  MOTION          : Static hold; hard cut
+  ON-SCREEN TEXT  : THE THIRD REASON: TAXES
+  SOUND EFFECT    : Marker scribble on "taxes"
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 89 | 7:14 - 7:20 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "The government demands that you pay..."
+  IMAGE PROMPT    : Medium shot, the protagonist handing a banknote through a counter window to a
+                    clerk, a big sign above showing a coin and a form, a queue of small stick
+                    figures behind him holding the same notes, orange accent on the sign.
+  MOTION          : Slow pan left; hard cut
+  ON-SCREEN TEXT  : TAXES PAID IN RUPEES
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 90 | 7:20 - 7:27 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "And so does everyone else. Once..."
+  IMAGE PROMPT    : Diagram, a ring of small stick figures on cream paper, each holding a tax form
+                    and all pointing arrows inward at one banknote in the centre, like a magnet
+                    pulling, determined faces, orange accent on the central note.
+  MOTION          : Draw-on, left to right; hard cut
+  ON-SCREEN TEXT  : EVERYONE NEEDS IT
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 91 | 7:27 - 7:32 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "The paper does not carry its..."
+  IMAGE PROMPT    : Medium shot, a banknote opened like an empty box with nothing inside, a crowd of
+                    small glowing stick figures behind it holding a lantern of light, a few figures
+                    turning away, wobbly ground, orange accent on the lantern.
+  MOTION          : Slow push-in; hard cut
+  ON-SCREEN TEXT  : THE CROWD HOLDS VALUE
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 92 | 7:32 - 7:38 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "On the evening of 8 November..."
+  IMAGE PROMPT    : Wide shot, a cosy living room at evening, a family of stick figures staring at a
+                    TV where a stick figure official stands at a podium, the family clutching
+                    bundles of 500 and 1,000 notes with alarmed faces, orange accent on the TV glow.
+  MOTION          : Slow pan right; 0.3 s dissolve
+  ON-SCREEN TEXT  : 8 NOVEMBER 2016
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 93 | 7:38 - 7:41 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "The paper had not changed. The..."
+  IMAGE PROMPT    : Close-up on two identical banknotes side by side under a magnifying glass, tiny
+                    green ticks beside the same ink and the same colour, calm deadpan mood, soft
+                    shadow, cream background, orange accent on the glass rim.
+  MOTION          : Static hold; hard cut
+  ON-SCREEN TEXT  : SAME PAPER, SAME INK
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 94 | 7:41 - 7:47 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "But the promise had been withdrawn,..."
+  IMAGE PROMPT    : Medium shot, a long queue of worried stick figures holding bundles of old notes
+                    outside a bank counter, a clerk behind the window, a heavy stamp mark floating
+                    over one note, orange accent on the stamp.
+  MOTION          : Slow pan left; hard cut
+  ON-SCREEN TEXT  : EXCHANGE AT A BANK
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 95 | 7:47 - 7:54 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "That was a very sharp lesson...."
+  IMAGE PROMPT    : Medium shot, the protagonist at a chalkboard where a drawn banknote is half
+                    wiped away but a crowd of tiny figures beside it stays, a glass phone resting on
+                    the ledge, pointing at the crowd with a calm smile, orange accent on the crowd
+                    drawing.
+  MOTION          : Slow push-in; hard cut
+  ON-SCREEN TEXT  : AGREEMENT IS THE MONEY
+  SOUND EFFECT    : Soft ding on "shared agreement"
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 96 | 7:54 - 8:01 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "India's UPI system, the instant payments..."
+  IMAGE PROMPT    : Wide shot, a glowing glass phone in the centre with streams of tiny coin icons
+                    zipping out to many small stick figures around it, lightning-bolt icons for
+                    instant, a crossed-out banknote in the corner, orange accent on the bolts.
+  MOTION          : Slow pull-out; hard cut
+  ON-SCREEN TEXT  : UPI / BILLIONS PER MONTH
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 97 | 8:01 - 8:05 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "The tea seller's QR code is..."
+  IMAGE PROMPT    : Medium shot, the tea seller proudly pointing at a square QR code sign propped by
+                    his kettle while the protagonist scans it with a glass phone and smiles, the
+                    same chai stall as the opening, orange accent on the QR sign.
+  MOTION          : Slow pan right; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 98 | 8:05 - 8:10 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Now, here is the part most..."
+  IMAGE PROMPT    : Medium shot, the protagonist leaning toward the viewer with a finger to his lips
+                    as if sharing a secret, holding a sealed envelope with a question mark, a small
+                    crossed-out government building in a thought bubble, orange accent on the
+                    envelope.
+  MOTION          : Slow push-in; dip to cream 0.5 s
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 99 | 8:10 - 8:15 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "During the Second World War, prisoners..."
+  IMAGE PROMPT    : Wide shot, a simple prisoner-of-war camp of plain wooden huts behind a low fence
+                    under a grey-blue sky, small stick figures in plain grey clothes sitting in the
+                    yard, a crossed-out shop sign on a post, orange accent on one hut door.
+  MOTION          : Slow pan left; 0.3 s dissolve
+  ON-SCREEN TEXT  : SECOND WORLD WAR
+  SOUND EFFECT    : Very low wind ambience (runs to scene 104)
+  AMBIENCE        : Very low wind ambience
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 100 | 8:15 - 8:22 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "They had only the small rations..."
+  IMAGE PROMPT    : Wide shot, a camp yard where grey-clothed stick figures lay small blankets with
+                    tins, soap and tiny parcels like a mini market, a cigarette pack on a pole
+                    glowing like a price sign, hopeful mood, grey-blue sky, orange accent on the
+                    glowing pack.
+  MOTION          : Slow pull-out; hard cut
+  ON-SCREEN TEXT  : A MARKET APPEARS
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low wind ambience
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 101 | 8:22 - 8:26 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Prisoners quoted the price of a..."
+  IMAGE PROMPT    : Medium shot, two stick figures in grey clothes haggling at a plank table, one
+                    holding a tin of food, the other fanning out a few cigarettes, a hand-drawn
+                    price sign on a stick showing a cigarette icon, orange accent on the sign.
+  MOTION          : Slow pan right; hard cut
+  ON-SCREEN TEXT  : PRICES IN CIGARETTES
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low wind ambience
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 102 | 8:26 - 8:29 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Many accepted cigarettes even when they..."
+  IMAGE PROMPT    : Close-up on a stick figure with a deadpan face holding a pack of cigarettes like
+                    a coin, a big crossed-out smoking icon beside him, a thought bubble with a tin
+                    of food, orange accent on the pack.
+  MOTION          : Static hold; hard cut
+  ON-SCREEN TEXT  : NON-SMOKERS ACCEPTED TOO
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low wind ambience
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 103 | 8:29 - 8:34 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "A group of people who needed..."
+  IMAGE PROMPT    : Wide shot, a circle of small stick figures in plain grey clothes around one
+                    glowing pack of cigarettes on a stool, each nodding and pointing at it, thought
+                    bubbles holding their own goods, warm lamp glow in the dull yard, orange accent
+                    on the glow.
+  MOTION          : Slow push-in; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low wind ambience
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 104 | 8:34 - 8:41 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "It happened with shells, with stones,..."
+  IMAGE PROMPT    : Diagram, a horizontal strip on cream paper with four small icons in a row, a
+                    cowrie shell, a stone disc, a silver coin and a cigarette pack, joined by a long
+                    arrow that loops back to the start, orange accent on the loop arrow.
+  MOTION          : Draw-on, left to right; hard cut
+  ON-SCREEN TEXT  : KEEPS BEING REDISCOVERED
+  SOUND EFFECT    : none (wind ambience ends)
+  AMBIENCE        : Very low wind ambience
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 105 | 8:41 - 8:45 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Every kind of money you consider..."
+  IMAGE PROMPT    : Medium shot, the protagonist holding out a seashell, a stamped metal coin and a
+                    glass phone across his open arms, each with a tiny wondering face, soft bright
+                    street backdrop, orange accent on the shell.
+  MOTION          : Slow push-in; dip to cream 0.5 s
+  ON-SCREEN TEXT  : ONCE STRANGE TO SOMEONE
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 106 | 8:45 - 8:50 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "A shell is strange. A stamped..."
+  IMAGE PROMPT    : Three-panel split screen showing a cowrie shell, a stamped metal disc and a
+                    glass phone, each held out by a goofy stick figure with a small question mark,
+                    different pale backgrounds, thin dividers, orange accent on the phone.
+  MOTION          : Mask wipe reveal; hard cut
+  ON-SCREEN TEXT  : SHELL / DISC / PHONE
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 107 | 8:50 - 8:54 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "The line between a valuable thing..."
+  IMAGE PROMPT    : Diagram, a wobbly hand-drawn line on cream paper dividing a pile of shiny golden
+                    objects from a pile of dull pebbles, a big eraser rubbing the line away, the
+                    protagonist watching with curious eyes, orange accent on the line.
+  MOTION          : Draw-on, left to right; hard cut
+  ON-SCREEN TEXT  : NATURE DOESN'T DRAW IT
+  SOUND EFFECT    : Marker scribble on the label
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 108 | 8:54 - 8:58 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "It is drawn by what a..."
+  IMAGE PROMPT    : Wide shot, a crowd of small stick figures drawing one wavy line together with a
+                    giant crayon held by many hands, thought bubbles all showing the same coin,
+                    bright flat colours, orange accent on the crayon.
+  MOTION          : Slow pan right; hard cut
+  ON-SCREEN TEXT  : A CROWD AGREES
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 109 | 8:58 - 9:03 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "That includes your salary. That includes..."
+  IMAGE PROMPT    : Three-panel strip, left a pay envelope, middle a piggy bank, right a 15-rupee
+                    note beside a steaming tea glass, the protagonist's hand reaching toward each,
+                    thin dividers, cream background, orange accent on the tea glass.
+  MOTION          : Slow pan left; hard cut
+  ON-SCREEN TEXT  : SALARY / SAVINGS / 15 RUPEES
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+----------------------------------------------------------------------------------------------------
+SCENE 110 | 9:03 - 9:09 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "All of it is a story..."
+  IMAGE PROMPT    : Wide shot, thousands of tiny stick figures on a hill, each with a small speech
+                    bubble, all pointing toward one glowing banknote on the horizon like a parade of
+                    strangers, sunset sky, orange accent on the banknote.
+  MOTION          : Slow pull-out; hard cut
+  ON-SCREEN TEXT  : MILLIONS OF STRANGERS
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 5 - Steady, slightly serious (Warm pad, piano, low cello, muted pulse), 94
+                    BPM, -22 dB
+
+
+##### SECTION: Callback ending  (Music cue 6, 9:09 - 10:06) #####
+
+----------------------------------------------------------------------------------------------------
+SCENE 111 | 9:09 - 9:15 | HOLD 6 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "So, next time you pay for..."
+  IMAGE PROMPT    : Medium shot, the protagonist at the tea stall holding a glass of tea in one hand
+                    and a banknote in the other, one eyebrow raised, a thought bubble with an equals
+                    sign between paper and tea crossed out, orange accent on the kettle.
+  MOTION          : Slow push-in; dip to cream 0.5 s
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 6 - Wistful, warm (Solo piano, soft strings), 80 BPM, -20 dB (up to -12 dB
+                    in pauses)
+
+----------------------------------------------------------------------------------------------------
+SCENE 112 | 9:15 - 9:18 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "The tea seller is not trading..."
+  IMAGE PROMPT    : Close-up on the tea seller with a puzzled grin holding a banknote and a tea
+                    glass, a looping arrow between them crossed out, curls of steam, warm stall
+                    light, tiled counter, orange accent on the glass.
+  MOTION          : Static hold; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 6 - Wistful, warm (Solo piano, soft strings), 80 BPM, -20 dB (up to -12 dB
+                    in pauses)
+
+----------------------------------------------------------------------------------------------------
+SCENE 113 | 9:18 - 9:22 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "He is trading it for the..."
+  IMAGE PROMPT    : Medium shot, the tea seller daydreaming with a big thought bubble showing sacks
+                    of rice, a notebook and a smiling shopkeeper handing them over, a calendar page
+                    marked tomorrow beside it, warm colours, orange accent on the notebook.
+  MOTION          : Slow pan right; hard cut
+  ON-SCREEN TEXT  : RICE, NOTEBOOK, ANYTHING
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 6 - Wistful, warm (Solo piano, soft strings), 80 BPM, -20 dB (up to -12 dB
+                    in pauses)
+
+----------------------------------------------------------------------------------------------------
+SCENE 114 | 9:22 - 9:27 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "And he is sure that someone..."
+  IMAGE PROMPT    : Close-up on the tea seller's hands tucking a banknote into his apron pocket, a
+                    tiny green tick glowing above the pocket, a confident smile, warm stall light,
+                    cream background, orange accent on the tick.
+  MOTION          : Push-in on detail; hard cut
+  ON-SCREEN TEXT  : CERTAINTY IS THE PRODUCT
+  SOUND EFFECT    : Soft ding on "real product"
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 6 - Wistful, warm (Solo piano, soft strings), 80 BPM, -20 dB (up to -12 dB
+                    in pauses)
+
+----------------------------------------------------------------------------------------------------
+SCENE 115 | 9:27 - 9:34 | HOLD 7 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "Money solved a problem that kept..."
+  IMAGE PROMPT    : Medium shot, the protagonist as the barefoot farmer in a plain brown tunic
+                    stepping off a dotted looping circle path onto a straight arrow path, two small
+                    stick figures on opposite sides holding hands across it, hopeful mood, orange
+                    accent on the straight arrow.
+  MOTION          : Slow pull-out; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 6 - Wistful, warm (Solo piano, soft strings), 80 BPM, -20 dB (up to -12 dB
+                    in pauses)
+
+----------------------------------------------------------------------------------------------------
+SCENE 116 | 9:34 - 9:39 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "You are looking at a bridge..."
+  IMAGE PROMPT    : Split screen, left a sunny wooden bridge with two small stick figures meeting in
+                    the middle, right a sealed glass jar holding a glowing coin beside a rotten
+                    fruit core with stink lines, thin dividing line, orange accent on the jar.
+  MOTION          : Mask wipe reveal; hard cut
+  ON-SCREEN TEXT  : BRIDGE / MEMORY
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 6 - Wistful, warm (Solo piano, soft strings), 80 BPM, -20 dB (up to -12 dB
+                    in pauses)
+
+----------------------------------------------------------------------------------------------------
+SCENE 117 | 9:39 - 9:44 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "You are looking at a ruler..."
+  IMAGE PROMPT    : Medium shot, a long wooden ruler stretched across the frame with a tea glass, a
+                    phone charger and a scooter standing on its marks, small stick figures nodding
+                    beside each, bright street colours, orange accent on the ruler.
+  MOTION          : Slow pan left; hard cut
+  ON-SCREEN TEXT  : THE RULER
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 6 - Wistful, warm (Solo piano, soft strings), 80 BPM, -20 dB (up to -12 dB
+                    in pauses)
+
+----------------------------------------------------------------------------------------------------
+SCENE 118 | 9:44 - 9:48 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "The note in your hand did..."
+  IMAGE PROMPT    : Close-up on the protagonist's open palm holding one banknote, a faint halo of
+                    tiny stick figures drawn around it, a calm smile, a crossed-out crown in a
+                    thought bubble, cream background, orange accent on the note.
+  MOTION          : Slow push-in; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 6 - Wistful, warm (Solo piano, soft strings), 80 BPM, -20 dB (up to -12 dB
+                    in pauses)
+
+----------------------------------------------------------------------------------------------------
+SCENE 119 | 9:48 - 9:53 | HOLD 5 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "It won because it solved the..."
+  IMAGE PROMPT    : Diagram, three small icons in a row on cream paper, a pair of swapping hands, an
+                    hourglass and a ruler, each with a green tick, all joined by arrows into a
+                    single banknote, orange accent on the banknote.
+  MOTION          : Draw-on, left to right; hard cut
+  ON-SCREEN TEXT  : SWAPPING / WAITING / MEASURING
+  SOUND EFFECT    : Marker scribble on the labels
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 6 - Wistful, warm (Solo piano, soft strings), 80 BPM, -20 dB (up to -12 dB
+                    in pauses)
+
+----------------------------------------------------------------------------------------------------
+SCENE 120 | 9:53 - 9:56 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "And because everyone around you agreed..."
+  IMAGE PROMPT    : Wide shot, the chai stall street from the opening at dusk, a crowd of small
+                    stick figures nodding together in lantern light, the protagonist in the middle
+                    holding his tea glass, deep blue sky, orange accent on the lanterns.
+  MOTION          : Slow pull-out; hard cut
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : none (music only)
+  MUSIC           : Cue 6 - Wistful, warm (Solo piano, soft strings), 80 BPM, -20 dB (up to -12 dB
+                    in pauses)
+
+----------------------------------------------------------------------------------------------------
+SCENE 121 | 9:56 - 9:59 | HOLD 3 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "The tea was real. The paper..."
+  IMAGE PROMPT    : Close-up on the protagonist's steaming tea glass on the stall counter beside one
+                    folded banknote with a tiny sleeping face, dusk lantern glow behind, the tea
+                    seller's smiling blurred figure in the background, calm quiet mood, orange
+                    accent on the glass.
+  MOTION          : Slow push-in; dip to black 0.5 s
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : Near-silence; gentle stall hum only, very low
+  AMBIENCE        : Very low stall hum only (near-silence)
+  MUSIC           : Cue 6 - Wistful, warm (Solo piano, soft strings), 80 BPM, -20 dB (up to -12 dB
+                    in pauses)
+
+----------------------------------------------------------------------------------------------------
+SCENE 122 | 9:59 - 10:03 | HOLD 4 seconds
+----------------------------------------------------------------------------------------------------
+  VOICE STARTS AT : "And all of us keep it...."
+  IMAGE PROMPT    : Wide shot, the chai stall street at night from far away, a tiny crowd of stick
+                    figures under glowing lanterns, the protagonist among them raising his tea
+                    glass, deep blue sky with a few stars, orange accent on the lanterns.
+  MOTION          : Slow pull-out; hold, then fade to black
+  ON-SCREEN TEXT  : none
+  SOUND EFFECT    : none
+  AMBIENCE        : Very low stall hum only (near-silence)
+  MUSIC           : Cue 6 - Wistful, warm (Solo piano, soft strings), 80 BPM, -20 dB (up to -12 dB
+                    in pauses)
+
+
+====================================================================================================
+PART 7. QUICK TIMING TABLE
+====================================================================================================
+   #   Start    End  Hold  Voice starts at
+   1    0:00   0:03    3s  Right now, there is probably a
+   2    0:03   0:07    4s  It might be glass and metal,
+   3    0:07   0:12    5s  with a face printed on it.
+   4    0:12   0:15    3s  In return, the stranger gave you
+   5    0:15   0:18    3s  Think about how odd that is.
+   6    0:18   0:22    4s  It is hot, sweet and does
+   7    0:22   0:27    5s  You cannot eat it. You cannot
+   8    0:27   0:33    6s  he would have a very bad
+   9    0:33   0:36    3s  So did the person who sold
+  10    0:36   0:42    6s  and the shop that sold you
+  11    0:42   0:46    4s  But the real answer to why
+  12    0:46   0:52    6s  Because the paper was never the
+  13    0:52   0:55    3s  And what they did instead explains
+  14    0:55   0:59    4s  To understand it, you have to
+  15    0:59   1:04    5s  Forget money for a moment. Ask
+  16    1:04   1:07    3s  It sounds easy. You have something,
+  17    1:07   1:12    5s  Economists have a name for the
+  18    1:12   1:20    8s  It means that for a swap
+  19    1:20   1:25    5s  Apply that rule to real life
+  20    1:25   1:30    5s  Picture a village about 5,000 years
+  21    1:30   1:33    3s  Your sandals have fallen apart, so
+  22    1:33   1:37    4s  He looks at your wheat and
+  23    1:37   1:41    4s  What he needs is a clay
+  24    1:41   1:44    3s  The potter does not want wheat
+  25    1:44   1:50    6s  By sunset, you have walked across
+  26    1:50   1:57    7s  Nobody was being difficult. Nobody had
+  27    1:57   2:03    6s  It gets worse. Even when two
+  28    2:03   2:06    3s  How many sacks of wheat is
+  29    2:06   2:12    6s  Now imagine a market with 100
+  30    2:12   2:19    7s  That is 4,950 separate prices to
+  31    2:19   2:25    6s  And every one of those prices
+  32    2:25   2:30    5s  The shortcut they found was surprisingly
+  33    2:30   2:36    6s  First you trade your wheat for
+  34    2:36   2:39    3s  Different societies picked different things. Some used
+  35    2:39   2:44    5s  Across India, Africa and China, people
+  36    2:44   2:47    3s  These were not coins. They were
+  37    2:47   2:53    6s  They were just things that enough
+  38    2:53   2:59    6s  Shells and cattle had their problems,
+  39    2:59   3:07    8s  Shells are bulky in large amounts.
+  40    3:07   3:14    7s  Around 600 BC, in what is
+  41    3:14   3:17    3s  The mark said, in effect, this
+  42    3:17   3:21    4s  Among the earliest coins in India,
+  43    3:21   3:27    6s  In the 1540s, the ruler Sher
+  44    3:27   3:31    4s  Here is something that will reframe
+  45    3:31   3:35    4s  On the Pacific island of Yap,
+  46    3:35   3:40    5s  Some are over 3 m across
+  47    3:40   3:47    7s  So when a stone changed hands,
+  48    3:47   3:53    6s  There is a famous story that
+  49    3:53   4:01    8s  People still treated it as owned,
+  50    4:01   4:06    5s  So, why does money beat swapping
+  51    4:06   4:09    3s  It is three things happening at
+  52    4:09   4:12    3s  Money is a middleman, so you
+  53    4:12   4:16    4s  Money is a memory, so value
+  54    4:16   4:19    3s  And money is a ruler, so
+  55    4:19   4:22    3s  Take them one at a time.
+  56    4:22   4:25    3s  Go back to the farmer with
+  57    4:25   4:29    4s  With money, the cobbler does not
+  58    4:29   4:32    3s  He only needs the thing everyone
+  59    4:32   4:37    5s  You sell your wheat to anyone
+  60    4:37   4:43    6s  Two swaps that had to happen
+  61    4:43   4:46    3s  Money turned one impossible meeting into
+  62    4:46   4:51    5s  Think of it like a bridge.
+  63    4:51   4:56    5s  Money did not win because it
+  64    4:56   5:00    4s  There is a hidden snowball inside
+  65    5:00   5:04    4s  One accepts only goats. The other
+  66    5:04   5:11    7s  Which one gets more customers? The
+  67    5:11   5:16    5s  Each new person who takes it
+  68    5:16   5:25    9s  Economists call this a network effect.
+  69    5:25   5:30    5s  The second is the memory. Wheat
+  70    5:30   5:35    5s  If your wealth is the thing
+  71    5:35   5:40    5s  A note in a drawer does
+  72    5:40   5:45    5s  You can earn today and spend
+  73    5:45   5:52    7s  Money lets you carry value across
+  74    5:52   5:56    4s  That is why a farmer wanted
+  75    5:56   6:00    4s  The third is the ruler. Look
+  76    6:00   6:06    6s  A cup of tea is about
+  77    6:06   6:11    5s  You never convert one into another
+  78    6:11   6:17    6s  That is why the 4,950 prices
+  79    6:17   6:24    7s  You can compare a bus ticket
+  80    6:24   6:29    5s  Money did not just solve a
+  81    6:29   6:36    7s  Now comes the part that makes
+  82    6:36   6:41    5s  Paper money first appeared in China
+  83    6:41   6:47    6s  It started as receipts that merchants
+  84    6:47   6:54    7s  Over time, the receipts themselves began
+  85    6:54   7:01    7s  Read an Indian banknote and you
+  86    7:01   7:06    5s  So, why do people trust the
+  87    7:06   7:11    5s  Part is law, because the government
+  88    7:11   7:14    3s  And many economists point to a
+  89    7:14   7:20    6s  The government demands that you pay
+  90    7:20   7:27    7s  And so does everyone else. Once
+  91    7:27   7:32    5s  The paper does not carry its
+  92    7:32   7:38    6s  On the evening of 8 November
+  93    7:38   7:41    3s  The paper had not changed. The
+  94    7:41   7:47    6s  But the promise had been withdrawn,
+  95    7:47   7:54    7s  That was a very sharp lesson.
+  96    7:54   8:01    7s  India's UPI system, the instant payments
+  97    8:01   8:05    4s  The tea seller's QR code is
+  98    8:05   8:10    5s  Now, here is the part most
+  99    8:10   8:15    5s  During the Second World War, prisoners
+ 100    8:15   8:22    7s  They had only the small rations
+ 101    8:22   8:26    4s  Prisoners quoted the price of a
+ 102    8:26   8:29    3s  Many accepted cigarettes even when they
+ 103    8:29   8:34    5s  A group of people who needed
+ 104    8:34   8:41    7s  It happened with shells, with stones,
+ 105    8:41   8:45    4s  Every kind of money you consider
+ 106    8:45   8:50    5s  A shell is strange. A stamped
+ 107    8:50   8:54    4s  The line between a valuable thing
+ 108    8:54   8:58    4s  It is drawn by what a
+ 109    8:58   9:03    5s  That includes your salary. That includes
+ 110    9:03   9:09    6s  All of it is a story
+ 111    9:09   9:15    6s  So, next time you pay for
+ 112    9:15   9:18    3s  The tea seller is not trading
+ 113    9:18   9:22    4s  He is trading it for the
+ 114    9:22   9:27    5s  And he is sure that someone
+ 115    9:27   9:34    7s  Money solved a problem that kept
+ 116    9:34   9:39    5s  You are looking at a bridge
+ 117    9:39   9:44    5s  You are looking at a ruler
+ 118    9:44   9:48    4s  The note in your hand did
+ 119    9:48   9:53    5s  It won because it solved the
+ 120    9:53   9:56    3s  And because everyone around you agreed
+ 121    9:56   9:59    3s  The tea was real. The paper
+ 122    9:59  10:03    4s  And all of us keep it.
+
+Timings are estimates (plus or minus 5%). Send the timestamped transcript or real audio length to re-time every scene.

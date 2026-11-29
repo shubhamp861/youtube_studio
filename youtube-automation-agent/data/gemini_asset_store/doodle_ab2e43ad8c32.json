@@ -1,0 +1,28 @@
+{
+  "id": "doodle_ab2e43ad8c32",
+  "hash": "ab2e43ad8c324b1e124a4c52a9348a19fe8e03f3ce54104e2fea90ed5e8f3645",
+  "promptText": "A floating transparent crystal prism refracting rainbow light beams onto a polished marble floor",
+  "badgeText": "PRISM REFRACTION",
+  "normalizedPrompt": "a floating transparent crystal prism refracting rainbow light beams onto a polished marble floor",
+  "keywords": [
+    "beams",
+    "crystal",
+    "floating",
+    "floor",
+    "light",
+    "marble",
+    "polished",
+    "prism",
+    "rainbow",
+    "refracting",
+    "refraction",
+    "transparent"
+  ],
+  "svgFile": "doodle_ab2e43ad8c32.svg",
+  "metaFile": "doodle_ab2e43ad8c32.json",
+  "model": "gemini-2.5-flash",
+  "createdAt": "2026-11-19T11:14:32.545Z",
+  "lastUsedAt": "2026-11-19T11:14:32.545Z",
+  "usageCount": 1,
+  "fileSize": 314
+}

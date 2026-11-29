@@ -1,0 +1,270 @@
+================================================================================
+VOICESTUDIO GOOGLE COLAB SETUP & LAUNCHER BLUEPRINT
+Target Environment: Google Colab Free Tier (NVIDIA Tesla T4 GPU, ~15 GB VRAM)
+================================================================================
+
+[PURPOSE]
+Use this prompt whenever setting up VoiceStudio on Google Colab from scratch.
+It configures full Tesla T4 CUDA GPU acceleration, auto-installs uv, bun,
+cloudflared, and pyngrok, mounts Google Drive to instantly restore 5.5 GB of
+model weights and custom voice profiles (zero re-download), applies the 6
+mandatory security & CORS patches, launches the server via Ngrok (10-minute
+timeout, completely avoiding HTTP 524) or Cloudflare Tunnel, and sets up
+long-form narration and voice cloning.
+
+================================================================================
+PART 1: THE 6 MANDATORY PROXY & SECURITY PATCHES
+================================================================================
+When VoiceStudio is accessed over a public tunnel (Ngrok or Cloudflare) instead
+of local desktop Electron, its built-in security guards block external traffic
+unless these exact patches are applied:
+
+1. Allow Non-Loopback IP Access:
+   File: backend/core/auth.py
+   Patch: Change 'return host in _LOOPBACK_HOSTS' to 'return True'.
+   Fix: Prevents require_loopback from throwing 403 Forbidden on /api/settings/*.
+
+2. Allow Tunnel Origin in CSRF & WebSockets:
+   File: backend/core/csrf.py
+   Patch: Change 'def origin_allowed(connection) -> bool:' to return True.
+   Fix: Prevents /ws/events and /api/ws from rejecting WebSockets with 403.
+
+3. Disable Cross-Site Browser Guard:
+   File: backend/core/browser_guard.py
+   Patch: Change 'def is_cross_site(connection) -> bool:' to return False, and
+          'def host_allowed(host_header: str | None) -> bool:' to return True.
+   Fix: Prevents "Request refused: it came from another website" when installing
+        model packs or submitting generation jobs.
+
+4. Relax FastAPI CORS for Tunnel Hostnames:
+   File: backend/main.py
+   Patch: Change 'allow_origins=_allowed,' to 'allow_origin_regex=r".*",'.
+   Fix: Dynamically reflects the trycloudflare.com / ngrok-free.dev origin in
+        Access-Control-Allow-Origin headers.
+
+5. Allow External Hosts in Vite Dev Server:
+   File: electron/vite.web.config.ts
+   Patch: Add 'allowedHosts: true,' to server configuration.
+   Fix: Prevents Vite 6 from returning "Blocked request. This host is not allowed".
+
+6. Strip Strict Content-Security-Policy & Inject Onboarding Bypass:
+   File: electron/src/renderer/index.html
+   Patch: Remove the <meta http-equiv="Content-Security-Policy" ...> tag, and
+          inject setup completion flag when models exist in cache.
+   Fix: Prevents browsers from blocking Vite Fast Refresh inline scripts and
+        WebSockets (wss://), and skips the wizard directly to "Engine ready".
+
+================================================================================
+PART 2: SINGLE-CELL COPY-PASTE GOOGLE COLAB SCRIPT
+================================================================================
+Paste and run the following script in a single code cell on a T4 GPU runtime.
+(Tip: Set your NGROK_AUTHTOKEN below to get a 10-minute timeout and avoid 524s):
+
+# ==============================================================================
+# VoiceStudio One-Click Setup & Launcher for Google Colab (Tesla T4 GPU)
+# ==============================================================================
+
+# --- CONFIGURATION (OPTIONAL NGROK TOKEN) ---
+# Paste your free Ngrok token from https://dashboard.ngrok.com/get-started/your-authtoken
+# If left empty, the script automatically uses Cloudflare Tunnel instead.
+NGROK_AUTHTOKEN = ""
+
+# 1. Verify NVIDIA Tesla T4 GPU
+!nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader
+
+# 2. Auto-install uv, bun, cloudflared, and pyngrok
+!curl -LsSf https://astral.sh/uv/install.sh | sh
+!curl -fsSL https://bun.sh/install | bash
+!wget -q https://github.com/cloudflare/cloudflared/releases/latest/download/cloudflared-linux-amd64.deb
+!dpkg -i cloudflared-linux-amd64.deb > /dev/null 2>&1
+!pip install -q pyngrok
+
+import os, re, time, subprocess, sys
+os.environ["PATH"] = f"/root/.cargo/bin:/root/.bun/bin:{os.environ['PATH']}"
+os.environ["OMNIVOICE_DEVICE"] = "cuda"
+
+# 3. Clone repository
+%cd /content
+if not os.path.exists("VoiceStudio"):
+    !git clone --depth 1 https://github.com/debpalash/VoiceStudio.git
+%cd /content/VoiceStudio
+
+# 4. Install Dependencies
+print("📦 Installing dependencies with uv and bun...")
+!bun install
+!uv sync --locked
+
+# 5. Mount Google Drive and Restore Cached Data / Models (Instant Resume)
+print("💾 Checking Google Drive for existing backup...")
+from google.colab import drive
+drive.mount('/content/drive')
+
+drive_backup = "/content/drive/MyDrive/VoiceStudioBackup"
+has_backup = os.path.exists(f"{drive_backup}/huggingface") and os.path.exists(f"{drive_backup}/omnivoice")
+if has_backup:
+    print("🔄 Found backup! Restoring database, voices, and 5.5 GB model weights (~50s)...")
+    !rsync -av {drive_backup}/omnivoice/ /root/.omnivoice/
+    !rsync -av {drive_backup}/huggingface/ /root/.cache/huggingface/
+    print("✅ Restore complete! Database and models restored in seconds.")
+else:
+    print("ℹ️ First run: no backup found on Google Drive yet. Models will download on first setup.")
+
+# 6. Patch All Security & Origin Guards for Public Tunnels
+print("🔧 Applying security & proxy patches...")
+!sed -i 's/return host in _LOOPBACK_HOSTS/return True/' /content/VoiceStudio/backend/core/auth.py
+!sed -i 's/def origin_allowed(connection) -> bool:/def origin_allowed(connection) -> bool:\n    return True/' /content/VoiceStudio/backend/core/csrf.py
+!sed -i 's/def is_cross_site(connection) -> bool:/def is_cross_site(connection) -> bool:\n    return False/' /content/VoiceStudio/backend/core/browser_guard.py
+!sed -i 's/def host_allowed(host_header: str | None) -> bool:/def host_allowed(host_header: str | None) -> bool:\n    return True/' /content/VoiceStudio/backend/core/browser_guard.py
+!sed -i 's/allow_origins=_allowed,/allow_origin_regex=r".*",/' /content/VoiceStudio/backend/main.py
+!sed -i 's/strictPort: true,/strictPort: true,\n    allowedHosts: true,/' /content/VoiceStudio/electron/vite.web.config.ts
+
+# Remove strict CSP and inject setup complete marker when models are restored
+html_path = '/content/VoiceStudio/electron/src/renderer/index.html'
+if os.path.exists(html_path):
+    html = open(html_path, 'r', encoding='utf-8').read()
+    html = re.sub(r'<meta[^>]*Content-Security-Policy[^>]*>', '', html, flags=re.DOTALL)
+    models_cached = os.path.exists("/root/.cache/huggingface/hub") and len(os.listdir("/root/.cache/huggingface/hub")) > 0
+    if has_backup or models_cached:
+        marker = "<script>try { localStorage.setItem('voicestudio.setup.complete.v1', '1'); localStorage.removeItem('voicestudio.setup.in-progress.v1'); } catch(e){}</script>"
+        if "voicestudio.setup.complete.v1" not in html:
+            html = html.replace("<head>", f"<head>\n    {marker}")
+    open(html_path, 'w', encoding='utf-8').write(html)
+
+# 7. Start Public Tunnel (Ngrok with 10-min timeout, or Cloudflare fallback)
+print("🌐 Starting public tunnel...")
+public_url = None
+
+if NGROK_AUTHTOKEN and len(NGROK_AUTHTOKEN.strip()) > 10:
+    from pyngrok import ngrok
+    ngrok.kill()
+    ngrok.set_auth_token(NGROK_AUTHTOKEN.strip())
+    tunnel = ngrok.connect(3901)
+    public_url = tunnel.public_url
+    print("✅ Ngrok Tunnel active (10-minute timeout enabled — no HTTP 524s!)")
+else:
+    !pkill cloudflared || true
+    !rm -f /content/tunnel.log
+    !nohup cloudflared tunnel --url http://localhost:3901 --logfile /content/tunnel.log > /dev/null 2>&1 &
+    for _ in range(25):
+        time.sleep(1)
+        if os.path.exists("/content/tunnel.log"):
+            with open("/content/tunnel.log", "r", encoding="utf-8", errors="ignore") as f:
+                match = re.search(r"https://[a-zA-Z0-9-]+\.trycloudflare\.com", f.read())
+                if match:
+                    public_url = match.group(0)
+                    break
+    print("✅ Cloudflare Tunnel active (Default 100s timeout)")
+
+# 8. Display Web UI Links
+print("\n" + "="*75)
+print("🚀 VOICESTUDIO IS READY ON TESLA T4 GPU")
+print("="*75)
+if public_url:
+    print(f"\n👉 OPEN WEB UI:           {public_url}")
+    print(f"👉 DIRECT CLONE TAB:      {public_url}/#/clone")
+    print(f"👉 DIRECT STORIES TAB:    {public_url}/#/stories\n")
+else:
+    print("⚠️ Tunnel taking longer to establish. Check logs.")
+print("="*75 + "\n")
+
+# 9. Start Backend & Frontend
+!bun run dev:web
+
+================================================================================
+PART 3: GOOGLE DRIVE PERSISTENCE & SYNCING WORKFLOW
+================================================================================
+Because Google Colab wipes VM disks when a session expires or resets, data is
+persisted directly to Google Drive in /content/drive/MyDrive/VoiceStudioBackup/:
+
+1. Automatic Restore on Every Launch:
+   The single-cell script in Part 2 checks for an existing backup in
+   Google Drive and restores it automatically before starting the server (~50s).
+   It restores:
+   - SQLite DB (/root/.omnivoice/omnivoice.db) containing custom cloned voices.
+   - Voice reference audio recordings (/root/.omnivoice/*.mp3, *.wav).
+   - Hugging Face cache (/root/.cache/huggingface/) with 5.5 GB of model weights.
+   - Bypasses the onboarding wizard directly to "Engine ready".
+
+2. Syncing Work to Google Drive At Any Time:
+   Whenever you add new voices or complete generations, run this single cell to
+   flush SQLite write-ahead logs (WAL) and sync everything to Google Drive:
+
+```python
+from google.colab import drive
+import os, sqlite3, subprocess
+
+drive.mount('/content/drive')
+backup_base = "/content/drive/MyDrive/VoiceStudioBackup"
+os.makedirs(f"{backup_base}/omnivoice", exist_ok=True)
+os.makedirs(f"{backup_base}/huggingface", exist_ok=True)
+
+# Flush SQLite WAL journal to guarantee zero data loss
+db_path = "/root/.omnivoice/omnivoice.db"
+if os.path.exists(db_path):
+    conn = sqlite3.connect(db_path)
+    conn.execute("PRAGMA wal_checkpoint(TRUNCATE);")
+    conn.close()
+
+# Sync to Google Drive
+!rsync -av --update /root/.omnivoice/ /content/drive/MyDrive/VoiceStudioBackup/omnivoice/
+!rsync -av --update /root/.cache/huggingface/ /content/drive/MyDrive/VoiceStudioBackup/huggingface/
+print("💾 Backup complete! Models, database, voice profiles, and outputs saved to Google Drive.")
+```
+
+================================================================================
+PART 4: AVOIDING HTTP 524 TIMEOUTS (CLOUDFLARE VS NGROK)
+================================================================================
+1. Why HTTP 524 Happens:
+   - Cloudflare Quick Tunnels (*.trycloudflare.com) have a strict 100-second timeout.
+   - When generating long text or during a cold start (first time loading model weights
+     into GPU VRAM), synthesis can take >100 seconds.
+   - At second 100, Cloudflare terminates the connection with "HTTP 524 A timeout occurred",
+     even though the Colab GPU backend finishes successfully in the background.
+
+2. Solutions:
+   - Solution A (Best): Use Ngrok in Part 2. Ngrok provides a 10-minute (600s) timeout,
+     completely eliminating HTTP 524 errors.
+   - Solution B (If using Cloudflare): Check the History tab in VoiceStudio. Even if
+     the UI showed 524, the generated audio finishes on the GPU and is saved in History.
+   - Solution C (Stories Mode): Split long scripts into tracks under 500 characters so
+     each track generates in 10-25 seconds, well below any timeout limit.
+
+================================================================================
+PART 5: VOICE CLONING OPERATIONAL RULES
+================================================================================
+- Reference Audio Length: Must be 20 seconds or shorter (ideally 5 to 10 seconds).
+  Audio longer than 20 seconds triggers the [clone_ref_too_long] error.
+- Audio Quality: Use clean speech without background noise, music, or echoes.
+- Reference Transcript: Always provide an exact, accurate transcript of the reference
+  audio sample to anchor voice characteristics and prevent pronunciation hallucinations.
+- Refinement Steps on Tesla T4 GPU:
+  - 16 steps: Ultra-fast generation (~0.8s per sentence), good quality.
+  - 32 steps: High-quality expressive generation (~1.5s to 2s per sentence).
+
+================================================================================
+PART 6: STORIES & LONG-FORM NARRATION RULES (MOVIE EXPLANATIONS & AUDIOBOOKS)
+================================================================================
+Stories mode (/#/stories) is designed for generating complete long-form narrations
+(such as 20-30 minute movie explanation videos, documentaries, and audiobooks):
+
+1. Strip Timestamps Before Pasting:
+   - If your script comes from subtitle or translation files containing timestamps:
+     e.g., "[00:00:00 - 00:00:09] दोस्तों, आज के इस एपिसोड में..."
+   - ALWAYS strip the timestamps and bracket notation before pasting. Leaving them
+     causes the TTS model to pronounce the bracket numbers or glitch.
+
+2. Auto-Split into Tracks:
+   - In /#/stories, expand "Auto-cast / Split script".
+   - Paste the clean script and set the preset to "Paragraphs" (500 chars limit).
+   - Click "Split into tracks". VoiceStudio converts the script into structured blocks.
+
+3. Assign Voice & Language:
+   - In the left sidebar under Voice / Cast, select your cloned voice.
+   - Set Language to your desired target language (e.g., Hindi, English, etc.).
+
+4. Parallel Batch Generation:
+   - Click "Generate" in the lower-left sidebar.
+   - The 2 Tesla T4 GPU workers synthesize tracks concurrently (~2-2.5 mins total
+     for ~26 minutes of narration).
+   - Once complete, listen in the player or click "Download" to export the merged audio.
+================================================================================

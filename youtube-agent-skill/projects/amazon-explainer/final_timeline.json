@@ -1,0 +1,1018 @@
+[
+  {
+    "scene_num": 1,
+    "id": "S001",
+    "start": 0.0,
+    "end": 5.871,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_001.png"
+  },
+  {
+    "scene_num": 2,
+    "id": "S002",
+    "start": 5.871,
+    "end": 10.568,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_002.png"
+  },
+  {
+    "scene_num": 3,
+    "id": "S003",
+    "start": 10.568,
+    "end": 16.146,
+    "duration": 5.578,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_003.png"
+  },
+  {
+    "scene_num": 4,
+    "id": "S004",
+    "start": 16.146,
+    "end": 19.897,
+    "duration": 3.751,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_004.png"
+  },
+  {
+    "scene_num": 5,
+    "id": "S005",
+    "start": 19.897,
+    "end": 27.236,
+    "duration": 7.339,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_005.png"
+  },
+  {
+    "scene_num": 6,
+    "id": "S006",
+    "start": 27.236,
+    "end": 34.001,
+    "duration": 6.765,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_006.png"
+  },
+  {
+    "scene_num": 7,
+    "id": "S007",
+    "start": 34.001,
+    "end": 41.496,
+    "duration": 7.496,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_007.png"
+  },
+  {
+    "scene_num": 8,
+    "id": "S008",
+    "start": 41.496,
+    "end": 44.619,
+    "duration": 3.123,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_008.png"
+  },
+  {
+    "scene_num": 9,
+    "id": "S009",
+    "start": 44.619,
+    "end": 49.316,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_009.png"
+  },
+  {
+    "scene_num": 10,
+    "id": "S010",
+    "start": 49.316,
+    "end": 54.377,
+    "duration": 5.061,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_010.png"
+  },
+  {
+    "scene_num": 11,
+    "id": "S011",
+    "start": 54.377,
+    "end": 58.709,
+    "duration": 4.333,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_011.png"
+  },
+  {
+    "scene_num": 12,
+    "id": "S012",
+    "start": 58.709,
+    "end": 63.406,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_012.png"
+  },
+  {
+    "scene_num": 13,
+    "id": "S013",
+    "start": 63.406,
+    "end": 68.103,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_013.png"
+  },
+  {
+    "scene_num": 14,
+    "id": "S014",
+    "start": 68.103,
+    "end": 72.537,
+    "duration": 4.434,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_014.png"
+  },
+  {
+    "scene_num": 15,
+    "id": "S015",
+    "start": 72.537,
+    "end": 79.658,
+    "duration": 7.121,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_015.png"
+  },
+  {
+    "scene_num": 16,
+    "id": "S016",
+    "start": 79.658,
+    "end": 84.093,
+    "duration": 4.435,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_016.png"
+  },
+  {
+    "scene_num": 17,
+    "id": "S017",
+    "start": 84.093,
+    "end": 88.061,
+    "duration": 3.968,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_017.png"
+  },
+  {
+    "scene_num": 18,
+    "id": "S018",
+    "start": 88.061,
+    "end": 92.487,
+    "duration": 4.426,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_018.png"
+  },
+  {
+    "scene_num": 19,
+    "id": "S019",
+    "start": 92.487,
+    "end": 96.283,
+    "duration": 3.796,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_019.png"
+  },
+  {
+    "scene_num": 20,
+    "id": "S020",
+    "start": 96.283,
+    "end": 101.376,
+    "duration": 5.092,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_020.png"
+  },
+  {
+    "scene_num": 21,
+    "id": "S021",
+    "start": 101.376,
+    "end": 108.025,
+    "duration": 6.65,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_021.png"
+  },
+  {
+    "scene_num": 22,
+    "id": "S022",
+    "start": 108.025,
+    "end": 111.548,
+    "duration": 3.523,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_022.png"
+  },
+  {
+    "scene_num": 23,
+    "id": "S023",
+    "start": 111.548,
+    "end": 116.244,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_023.png"
+  },
+  {
+    "scene_num": 24,
+    "id": "S024",
+    "start": 116.244,
+    "end": 122.876,
+    "duration": 6.632,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_024.png"
+  },
+  {
+    "scene_num": 25,
+    "id": "S025",
+    "start": 122.876,
+    "end": 129.248,
+    "duration": 6.372,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_025.png"
+  },
+  {
+    "scene_num": 26,
+    "id": "S026",
+    "start": 129.248,
+    "end": 135.031,
+    "duration": 5.783,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_026.png"
+  },
+  {
+    "scene_num": 27,
+    "id": "S027",
+    "start": 135.031,
+    "end": 142.076,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_027.png"
+  },
+  {
+    "scene_num": 28,
+    "id": "S028",
+    "start": 142.076,
+    "end": 146.773,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_028.png"
+  },
+  {
+    "scene_num": 29,
+    "id": "S029",
+    "start": 146.773,
+    "end": 151.47,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_029.png"
+  },
+  {
+    "scene_num": 30,
+    "id": "S030",
+    "start": 151.47,
+    "end": 155.314,
+    "duration": 3.844,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_030.png"
+  },
+  {
+    "scene_num": 31,
+    "id": "S031",
+    "start": 155.314,
+    "end": 159.689,
+    "duration": 4.375,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_031.png"
+  },
+  {
+    "scene_num": 32,
+    "id": "S032",
+    "start": 159.689,
+    "end": 164.386,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_032.png"
+  },
+  {
+    "scene_num": 33,
+    "id": "S033",
+    "start": 164.386,
+    "end": 169.083,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_033.png"
+  },
+  {
+    "scene_num": 34,
+    "id": "S034",
+    "start": 169.083,
+    "end": 174.954,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_034.png"
+  },
+  {
+    "scene_num": 35,
+    "id": "S035",
+    "start": 174.954,
+    "end": 180.825,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_035.png"
+  },
+  {
+    "scene_num": 36,
+    "id": "S036",
+    "start": 180.825,
+    "end": 185.799,
+    "duration": 4.974,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_036.png"
+  },
+  {
+    "scene_num": 37,
+    "id": "S037",
+    "start": 185.799,
+    "end": 190.218,
+    "duration": 4.419,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_037.png"
+  },
+  {
+    "scene_num": 38,
+    "id": "S038",
+    "start": 190.218,
+    "end": 197.426,
+    "duration": 7.208,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_038.png"
+  },
+  {
+    "scene_num": 39,
+    "id": "S039",
+    "start": 197.426,
+    "end": 201.96,
+    "duration": 4.534,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_039.png"
+  },
+  {
+    "scene_num": 40,
+    "id": "S040",
+    "start": 201.96,
+    "end": 209.005,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_040.png"
+  },
+  {
+    "scene_num": 41,
+    "id": "S041",
+    "start": 209.005,
+    "end": 213.37,
+    "duration": 4.365,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_041.png"
+  },
+  {
+    "scene_num": 42,
+    "id": "S042",
+    "start": 213.37,
+    "end": 220.747,
+    "duration": 7.377,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_042.png"
+  },
+  {
+    "scene_num": 43,
+    "id": "S043",
+    "start": 220.747,
+    "end": 225.83,
+    "duration": 5.083,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_043.png"
+  },
+  {
+    "scene_num": 44,
+    "id": "S044",
+    "start": 225.83,
+    "end": 232.489,
+    "duration": 6.659,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_044.png"
+  },
+  {
+    "scene_num": 45,
+    "id": "S045",
+    "start": 232.489,
+    "end": 237.186,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_045.png"
+  },
+  {
+    "scene_num": 46,
+    "id": "S046",
+    "start": 237.186,
+    "end": 243.056,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_046.png"
+  },
+  {
+    "scene_num": 47,
+    "id": "S047",
+    "start": 243.056,
+    "end": 247.753,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_047.png"
+  },
+  {
+    "scene_num": 48,
+    "id": "S048",
+    "start": 247.753,
+    "end": 253.624,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_048.png"
+  },
+  {
+    "scene_num": 49,
+    "id": "S049",
+    "start": 253.624,
+    "end": 258.189,
+    "duration": 4.565,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_049.png"
+  },
+  {
+    "scene_num": 50,
+    "id": "S050",
+    "start": 258.189,
+    "end": 264.192,
+    "duration": 6.003,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_050.png"
+  },
+  {
+    "scene_num": 51,
+    "id": "S051",
+    "start": 264.192,
+    "end": 271.237,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_051.png"
+  },
+  {
+    "scene_num": 52,
+    "id": "S052",
+    "start": 271.237,
+    "end": 276.663,
+    "duration": 5.426,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_052.png"
+  },
+  {
+    "scene_num": 53,
+    "id": "S053",
+    "start": 276.663,
+    "end": 283.265,
+    "duration": 6.602,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_053.png"
+  },
+  {
+    "scene_num": 54,
+    "id": "S054",
+    "start": 283.265,
+    "end": 288.85,
+    "duration": 5.585,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_054.png"
+  },
+  {
+    "scene_num": 55,
+    "id": "S055",
+    "start": 288.85,
+    "end": 293.456,
+    "duration": 4.606,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_055.png"
+  },
+  {
+    "scene_num": 56,
+    "id": "S056",
+    "start": 293.456,
+    "end": 300.592,
+    "duration": 7.136,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_056.png"
+  },
+  {
+    "scene_num": 57,
+    "id": "S057",
+    "start": 300.592,
+    "end": 305.639,
+    "duration": 5.048,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_057.png"
+  },
+  {
+    "scene_num": 58,
+    "id": "S058",
+    "start": 305.639,
+    "end": 312.333,
+    "duration": 6.694,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_058.png"
+  },
+  {
+    "scene_num": 59,
+    "id": "S059",
+    "start": 312.333,
+    "end": 318.204,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_059.png"
+  },
+  {
+    "scene_num": 60,
+    "id": "S060",
+    "start": 318.204,
+    "end": 321.727,
+    "duration": 3.523,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_060.png"
+  },
+  {
+    "scene_num": 61,
+    "id": "S061",
+    "start": 321.727,
+    "end": 326.31,
+    "duration": 4.584,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_061.png"
+  },
+  {
+    "scene_num": 62,
+    "id": "S062",
+    "start": 326.31,
+    "end": 332.295,
+    "duration": 5.984,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_062.png"
+  },
+  {
+    "scene_num": 63,
+    "id": "S063",
+    "start": 332.295,
+    "end": 338.165,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_063.png"
+  },
+  {
+    "scene_num": 64,
+    "id": "S064",
+    "start": 338.165,
+    "end": 342.862,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_064.png"
+  },
+  {
+    "scene_num": 65,
+    "id": "S065",
+    "start": 342.862,
+    "end": 348.733,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_065.png"
+  },
+  {
+    "scene_num": 66,
+    "id": "S066",
+    "start": 348.733,
+    "end": 354.604,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_066.png"
+  },
+  {
+    "scene_num": 67,
+    "id": "S067",
+    "start": 354.604,
+    "end": 359.301,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_067.png"
+  },
+  {
+    "scene_num": 68,
+    "id": "S068",
+    "start": 359.301,
+    "end": 363.998,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_068.png"
+  },
+  {
+    "scene_num": 69,
+    "id": "S069",
+    "start": 363.998,
+    "end": 369.868,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_069.png"
+  },
+  {
+    "scene_num": 70,
+    "id": "S070",
+    "start": 369.868,
+    "end": 373.391,
+    "duration": 3.523,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_070.png"
+  },
+  {
+    "scene_num": 71,
+    "id": "S071",
+    "start": 373.391,
+    "end": 380.436,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_071.png"
+  },
+  {
+    "scene_num": 72,
+    "id": "S072",
+    "start": 380.436,
+    "end": 387.481,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_072.png"
+  },
+  {
+    "scene_num": 73,
+    "id": "S073",
+    "start": 387.481,
+    "end": 391.824,
+    "duration": 4.342,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_073.png"
+  },
+  {
+    "scene_num": 74,
+    "id": "S074",
+    "start": 391.824,
+    "end": 396.875,
+    "duration": 5.051,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_074.png"
+  },
+  {
+    "scene_num": 75,
+    "id": "S075",
+    "start": 396.875,
+    "end": 401.571,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_075.png"
+  },
+  {
+    "scene_num": 76,
+    "id": "S076",
+    "start": 401.571,
+    "end": 407.442,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_076.png"
+  },
+  {
+    "scene_num": 77,
+    "id": "S077",
+    "start": 407.442,
+    "end": 412.139,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_077.png"
+  },
+  {
+    "scene_num": 78,
+    "id": "S078",
+    "start": 412.139,
+    "end": 418.01,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_078.png"
+  },
+  {
+    "scene_num": 79,
+    "id": "S079",
+    "start": 418.01,
+    "end": 423.483,
+    "duration": 5.473,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_079.png"
+  },
+  {
+    "scene_num": 80,
+    "id": "S080",
+    "start": 423.483,
+    "end": 429.752,
+    "duration": 6.269,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_080.png"
+  },
+  {
+    "scene_num": 81,
+    "id": "S081",
+    "start": 429.752,
+    "end": 435.623,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_081.png"
+  },
+  {
+    "scene_num": 82,
+    "id": "S082",
+    "start": 435.623,
+    "end": 440.32,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_082.png"
+  },
+  {
+    "scene_num": 83,
+    "id": "S083",
+    "start": 440.32,
+    "end": 447.365,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_083.png"
+  },
+  {
+    "scene_num": 84,
+    "id": "S084",
+    "start": 447.365,
+    "end": 454.41,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_084.png"
+  },
+  {
+    "scene_num": 85,
+    "id": "S085",
+    "start": 454.41,
+    "end": 460.281,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_085.png"
+  },
+  {
+    "scene_num": 86,
+    "id": "S086",
+    "start": 460.281,
+    "end": 465.37,
+    "duration": 5.089,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_086.png"
+  },
+  {
+    "scene_num": 87,
+    "id": "S087",
+    "start": 465.37,
+    "end": 469.674,
+    "duration": 4.304,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_087.png"
+  },
+  {
+    "scene_num": 88,
+    "id": "S088",
+    "start": 469.674,
+    "end": 476.719,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_088.png"
+  },
+  {
+    "scene_num": 89,
+    "id": "S089",
+    "start": 476.719,
+    "end": 483.764,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_089.png"
+  },
+  {
+    "scene_num": 90,
+    "id": "S090",
+    "start": 483.764,
+    "end": 490.81,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_090.png"
+  },
+  {
+    "scene_num": 91,
+    "id": "S091",
+    "start": 490.81,
+    "end": 496.385,
+    "duration": 5.575,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_091.png"
+  },
+  {
+    "scene_num": 92,
+    "id": "S092",
+    "start": 496.385,
+    "end": 503.726,
+    "duration": 7.341,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_092.png"
+  },
+  {
+    "scene_num": 93,
+    "id": "S093",
+    "start": 503.726,
+    "end": 509.427,
+    "duration": 5.701,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_093.png"
+  },
+  {
+    "scene_num": 94,
+    "id": "S094",
+    "start": 509.427,
+    "end": 514.625,
+    "duration": 5.199,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_094.png"
+  },
+  {
+    "scene_num": 95,
+    "id": "S095",
+    "start": 514.625,
+    "end": 520.164,
+    "duration": 5.539,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_095.png"
+  },
+  {
+    "scene_num": 96,
+    "id": "S096",
+    "start": 520.164,
+    "end": 527.655,
+    "duration": 7.491,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_096.png"
+  },
+  {
+    "scene_num": 97,
+    "id": "S097",
+    "start": 527.655,
+    "end": 531.906,
+    "duration": 4.251,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_097.png"
+  },
+  {
+    "scene_num": 98,
+    "id": "S098",
+    "start": 531.906,
+    "end": 537.777,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_098.png"
+  },
+  {
+    "scene_num": 99,
+    "id": "S099",
+    "start": 537.777,
+    "end": 544.822,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_099.png"
+  },
+  {
+    "scene_num": 100,
+    "id": "S100",
+    "start": 544.822,
+    "end": 549.66,
+    "duration": 4.838,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_100.png"
+  },
+  {
+    "scene_num": 101,
+    "id": "S101",
+    "start": 549.66,
+    "end": 556.564,
+    "duration": 6.904,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_101.png"
+  },
+  {
+    "scene_num": 102,
+    "id": "S102",
+    "start": 556.564,
+    "end": 563.609,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_102.png"
+  },
+  {
+    "scene_num": 103,
+    "id": "S103",
+    "start": 563.609,
+    "end": 569.48,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_103.png"
+  },
+  {
+    "scene_num": 104,
+    "id": "S104",
+    "start": 569.48,
+    "end": 575.406,
+    "duration": 5.926,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_104.png"
+  },
+  {
+    "scene_num": 105,
+    "id": "S105",
+    "start": 575.406,
+    "end": 581.222,
+    "duration": 5.816,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_105.png"
+  },
+  {
+    "scene_num": 106,
+    "id": "S106",
+    "start": 581.222,
+    "end": 588.267,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_106.png"
+  },
+  {
+    "scene_num": 107,
+    "id": "S107",
+    "start": 588.267,
+    "end": 594.138,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_107.png"
+  },
+  {
+    "scene_num": 108,
+    "id": "S108",
+    "start": 594.138,
+    "end": 599.597,
+    "duration": 5.459,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_108.png"
+  },
+  {
+    "scene_num": 109,
+    "id": "S109",
+    "start": 599.597,
+    "end": 607.054,
+    "duration": 7.457,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_109.png"
+  },
+  {
+    "scene_num": 110,
+    "id": "S110",
+    "start": 607.054,
+    "end": 612.726,
+    "duration": 5.672,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_110.png"
+  },
+  {
+    "scene_num": 111,
+    "id": "S111",
+    "start": 612.726,
+    "end": 621.144,
+    "duration": 8.418,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_111.png"
+  },
+  {
+    "scene_num": 112,
+    "id": "S112",
+    "start": 621.144,
+    "end": 628.189,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_112.png"
+  },
+  {
+    "scene_num": 113,
+    "id": "S113",
+    "start": 628.189,
+    "end": 635.234,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_113.png"
+  },
+  {
+    "scene_num": 114,
+    "id": "S114",
+    "start": 635.234,
+    "end": 642.28,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_114.png"
+  },
+  {
+    "scene_num": 115,
+    "id": "S115",
+    "start": 642.28,
+    "end": 648.017,
+    "duration": 5.737,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_115.png"
+  },
+  {
+    "scene_num": 116,
+    "id": "S116",
+    "start": 648.017,
+    "end": 652.847,
+    "duration": 4.831,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_116.png"
+  },
+  {
+    "scene_num": 117,
+    "id": "S117",
+    "start": 652.847,
+    "end": 658.718,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_117.png"
+  },
+  {
+    "scene_num": 118,
+    "id": "S118",
+    "start": 658.718,
+    "end": 662.241,
+    "duration": 3.523,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_118.png"
+  },
+  {
+    "scene_num": 119,
+    "id": "S119",
+    "start": 662.241,
+    "end": 669.286,
+    "duration": 7.045,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_119.png"
+  },
+  {
+    "scene_num": 120,
+    "id": "S120",
+    "start": 669.286,
+    "end": 673.983,
+    "duration": 4.697,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_120.png"
+  },
+  {
+    "scene_num": 121,
+    "id": "S121",
+    "start": 673.983,
+    "end": 680.835,
+    "duration": 6.852,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_121.png"
+  },
+  {
+    "scene_num": 122,
+    "id": "S122",
+    "start": 680.835,
+    "end": 688.512,
+    "duration": 7.678,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_122.png"
+  },
+  {
+    "scene_num": 123,
+    "id": "S123",
+    "start": 688.512,
+    "end": 692.77,
+    "duration": 4.257,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_123.png"
+  },
+  {
+    "scene_num": 124,
+    "id": "S124",
+    "start": 692.77,
+    "end": 698.64,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_124.png"
+  },
+  {
+    "scene_num": 125,
+    "id": "S125",
+    "start": 698.64,
+    "end": 704.511,
+    "duration": 5.871,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_125.png"
+  },
+  {
+    "scene_num": 126,
+    "id": "S126",
+    "start": 704.511,
+    "end": 712.99,
+    "duration": 8.479,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_126.png"
+  },
+  {
+    "scene_num": 127,
+    "id": "S127",
+    "start": 712.99,
+    "end": 720.95,
+    "duration": 7.96,
+    "image": "c:\\Drive-D\\git_repo\\youtube-agent-skill\\projects\\amazon-explainer\\scenes\\scene_127.png"
+  }
+]

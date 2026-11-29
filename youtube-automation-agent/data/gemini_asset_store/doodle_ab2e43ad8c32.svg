@@ -1,0 +1,5 @@
+<svg width="1920" height="1080" viewBox="0 0 1920 1080" xmlns="http://www.w3.org/2000/svg">
+  <rect width="1920" height="1080" fill="#faf8f5"/>
+  <circle cx="960" cy="540" r="100" fill="#fde047" stroke="#18181b" stroke-width="10"/>
+  <text x="960" y="560" font-size="40" text-anchor="middle">TEST SVG</text>
+</svg>
