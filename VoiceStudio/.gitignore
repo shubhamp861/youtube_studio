@@ -94,6 +94,8 @@ omnivoice_data/
 !tests/fixtures/omnivoice_data/
 !tests/fixtures/omnivoice_data/README.md
 !tests/fixtures/omnivoice_data/omnivoice.db
+!saved_voices/omnivoice.db
+!saved_voices/voices/*
 !tests/fixtures/omnivoice_data/voices/
 !tests/fixtures/omnivoice_data/voices/test-voice/
 !tests/fixtures/omnivoice_data/voices/test-voice/profile.json
