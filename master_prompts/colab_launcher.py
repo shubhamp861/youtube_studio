@@ -2,8 +2,11 @@
 # VoiceStudio Launcher (Zero Google Drive - Direct from GitHub + Ngrok)
 # ==============================================================================
 
-# --- CONFIGURATION (YOUR NGROK TOKEN) ---
+# --- CONFIGURATION ---
 NGROK_AUTHTOKEN = "3MeZu43BYxCRfzdAuzxnOGKU81Z_4QLGGfncqwBL2rHFSfRWQ"
+# Paste your GitHub Personal Access Token (required because youtube_studio is private),
+# or save it in Colab Secrets (key icon on left sidebar) as GITHUB_TOKEN
+GITHUB_TOKEN = ""
 
 # 1. Verify NVIDIA GPU
 !nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader
@@ -24,8 +27,26 @@ os.environ["OMNIVOICE_DEVICE"] = "cuda"
 
 # 3. Clone Repository from your GitHub
 %cd /content
+if not GITHUB_TOKEN:
+    try:
+        from google.colab import userdata
+        GITHUB_TOKEN = userdata.get("GITHUB_TOKEN") or ""
+    except Exception:
+        pass
+
 if not os.path.exists("youtube_studio"):
-    !git clone --depth 1 https://github.com/shubhamp861/youtube_studio.git
+    repo_url = (
+        f"https://{GITHUB_TOKEN.strip()}@github.com/shubhamp861/youtube_studio.git"
+        if GITHUB_TOKEN and GITHUB_TOKEN.strip()
+        else "https://github.com/shubhamp861/youtube_studio.git"
+    )
+    !GIT_TERMINAL_PROMPT=0 git clone --depth 1 "{repo_url}"
+
+if not os.path.exists("/content/youtube_studio/VoiceStudio"):
+    raise RuntimeError(
+        "❌ Failed to clone private repo 'shubhamp861/youtube_studio'. "
+        "Set GITHUB_TOKEN above (or in Colab Secrets) with a GitHub Personal Access Token (repo scope)."
+    )
 %cd /content/youtube_studio/VoiceStudio
 
 # 4. Instant Restore of Cloned Voices & Database from Repo
@@ -70,27 +91,35 @@ if os.path.exists(html_path):
         html = html.replace("<head>", f"<head>\n    {marker}")
     open(html_path, 'w', encoding='utf-8').write(html)
 
-# 7. Initialize Database & Accept Model Licences
-sys.path.insert(0, "/content/youtube_studio/VoiceStudio/backend")
+# 7. Initialize Database & Accept Model Licences (run inside .venv Python 3.11)
+init_code = """
+from core.db import init_db
 try:
-    from core.db import init_db
     init_db()
 except Exception as e:
-    print(f"init_db info: {e}")
+    print('init_db info:', e)
 
 from services.model_acceptance import _registry, accept, status, ensure_engine_accepted
-for m in _registry().get("models", []):
+for m in _registry().get('models', []):
     try:
-        st = status(m["id"])
-        if st.get("required") and not st.get("accepted"):
-            accept(m["id"], st["fingerprint"])
+        st = status(m['id'])
+        if st.get('required') and not st.get('accepted'):
+            accept(m['id'], st['fingerprint'])
     except Exception:
         pass
 try:
-    ensure_engine_accepted("omnivoice")
+    ensure_engine_accepted('omnivoice')
 except Exception:
     pass
-print("✓ Model licences verified.")
+print('✓ Model licences verified.')
+"""
+env = os.environ.copy()
+env["PYTHONPATH"] = "/content/youtube_studio/VoiceStudio/backend"
+subprocess.run(
+    ["/content/youtube_studio/VoiceStudio/.venv/bin/python", "-c", init_code],
+    env=env,
+    check=True,
+)
 
 # 8. Start VoiceStudio in Background
 print("🚀 Starting VoiceStudio server...")

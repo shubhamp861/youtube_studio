@@ -1,16 +1,18 @@
 # VoiceStudio Master Google Colab Launcher (Zero Google Drive Setup)
 
 This launcher runs VoiceStudio on Google Colab (Free Tesla T4 GPU) with:
-1. **Zero Google Drive Needed**: Custom cloned voices (`zem_tv`, `marvel_explaner`, `English_insta`, `sci_fic`) and SQLite database are cloned and restored directly from GitHub.
-2. **Ngrok 10-Minute Timeout**: Eliminates HTTP 524 timeouts on long-form narrations and cold starts.
-3. **Auto-Ready Verification**: Starts the server in the background and only prints the public URL once port 3901 is actively listening (eliminates `ERR_NGROK_8012`).
+1. **Zero Google Drive Needed**: Custom cloned voices (`zem_tv`, `marvel_explaner`, `English_insta`, `sci_fic`) and SQLite database are cloned and restored directly from GitHub (`shubhamp861/youtube_studio`).
+2. **Private Repo Support**: Reads `GITHUB_TOKEN` from the script or Colab Secrets (`userdata.get('GITHUB_TOKEN')`).
+3. **Python 3.11 `.venv` Init**: Initializes the database and accepts model licences inside `.venv/bin/python`.
+4. **Ngrok 10-Minute Timeout**: Eliminates HTTP 524 timeouts on long-form narrations and cold starts.
+5. **Auto-Ready Verification**: Starts the server in the background and only prints the public URL once port 3901 is actively listening (eliminates `ERR_NGROK_8012`).
 
 ---
 
 ## Prerequisites (Google Colab)
 1. Open a new notebook on [Google Colab](https://colab.research.google.com).
-2. Go to **Runtime ➔ Change runtime type**.
-3. Select **T4 GPU** as Hardware accelerator and click **Save**.
+2. Go to **Runtime ➔ Change runtime type** ➔ select **T4 GPU** ➔ **Save**.
+3. If `shubhamp861/youtube_studio` is private, add `GITHUB_TOKEN` (classic PAT with `repo` scope) in Colab's **🔑 Secrets** sidebar (toggle **Notebook access** ON), or paste it into `GITHUB_TOKEN = ""` below.
 
 ---
 
@@ -23,8 +25,11 @@ Copy and paste the code below into Code Cell 1 and run:
 # VoiceStudio Launcher (Zero Google Drive - Direct from GitHub + Ngrok)
 # ==============================================================================
 
-# --- CONFIGURATION (YOUR NGROK TOKEN) ---
+# --- CONFIGURATION ---
 NGROK_AUTHTOKEN = "3MeZu43BYxCRfzdAuzxnOGKU81Z_4QLGGfncqwBL2rHFSfRWQ"
+# Paste your GitHub Personal Access Token (required because youtube_studio is private),
+# or save it in Colab Secrets (key icon on left sidebar) as GITHUB_TOKEN
+GITHUB_TOKEN = ""
 
 # 1. Verify NVIDIA GPU
 !nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader
@@ -45,8 +50,26 @@ os.environ["OMNIVOICE_DEVICE"] = "cuda"
 
 # 3. Clone Repository from your GitHub
 %cd /content
+if not GITHUB_TOKEN:
+    try:
+        from google.colab import userdata
+        GITHUB_TOKEN = userdata.get("GITHUB_TOKEN") or ""
+    except Exception:
+        pass
+
 if not os.path.exists("youtube_studio"):
-    !git clone --depth 1 https://github.com/shubhamp861/youtube_studio.git
+    repo_url = (
+        f"https://{GITHUB_TOKEN.strip()}@github.com/shubhamp861/youtube_studio.git"
+        if GITHUB_TOKEN and GITHUB_TOKEN.strip()
+        else "https://github.com/shubhamp861/youtube_studio.git"
+    )
+    !GIT_TERMINAL_PROMPT=0 git clone --depth 1 "{repo_url}"
+
+if not os.path.exists("/content/youtube_studio/VoiceStudio"):
+    raise RuntimeError(
+        "❌ Failed to clone private repo 'shubhamp861/youtube_studio'. "
+        "Set GITHUB_TOKEN above (or in Colab Secrets) with a GitHub Personal Access Token (repo scope)."
+    )
 %cd /content/youtube_studio/VoiceStudio
 
 # 4. Instant Restore of Cloned Voices & Database from Repo
@@ -91,27 +114,35 @@ if os.path.exists(html_path):
         html = html.replace("<head>", f"<head>\n    {marker}")
     open(html_path, 'w', encoding='utf-8').write(html)
 
-# 7. Initialize Database & Accept Model Licences
-sys.path.insert(0, "/content/youtube_studio/VoiceStudio/backend")
+# 7. Initialize Database & Accept Model Licences (run inside .venv Python 3.11)
+init_code = """
+from core.db import init_db
 try:
-    from core.db import init_db
     init_db()
 except Exception as e:
-    print(f"init_db info: {e}")
+    print('init_db info:', e)
 
 from services.model_acceptance import _registry, accept, status, ensure_engine_accepted
-for m in _registry().get("models", []):
+for m in _registry().get('models', []):
     try:
-        st = status(m["id"])
-        if st.get("required") and not st.get("accepted"):
-            accept(m["id"], st["fingerprint"])
+        st = status(m['id'])
+        if st.get('required') and not st.get('accepted'):
+            accept(m['id'], st['fingerprint'])
     except Exception:
         pass
 try:
-    ensure_engine_accepted("omnivoice")
+    ensure_engine_accepted('omnivoice')
 except Exception:
     pass
-print("✓ Model licences verified.")
+print('✓ Model licences verified.')
+"""
+env = os.environ.copy()
+env["PYTHONPATH"] = "/content/youtube_studio/VoiceStudio/backend"
+subprocess.run(
+    ["/content/youtube_studio/VoiceStudio/.venv/bin/python", "-c", init_code],
+    env=env,
+    check=True,
+)
 
 # 8. Start VoiceStudio in Background
 print("🚀 Starting VoiceStudio server...")
