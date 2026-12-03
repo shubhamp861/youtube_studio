@@ -75,8 +75,8 @@ if not os.path.exists("/content/youtube_studio/VoiceStudio"):
 # 4. Instant Restore of Cloned Voices & Database from Repo
 print("💾 Restoring pre-configured cloned voices...")
 !mkdir -p /root/.omnivoice/voices
-!cp -rn saved_voices/* /root/.omnivoice/
-print("✓ Loaded: zem_tv, marvel_explaner, English_insta, sci_fic!")
+!rsync -a --ignore-existing saved_voices/ /root/.omnivoice/
+print("✓ Loaded all saved voices from repo!")
 
 # 5. Install Dependencies
 print("📦 Installing dependencies with uv and bun...")
