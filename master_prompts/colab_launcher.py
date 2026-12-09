@@ -1,9 +1,7 @@
 # ==============================================================================
-# VoiceStudio Launcher (Zero Google Drive - Direct from GitHub + Ngrok)
+# VoiceStudio One-Click Launcher for Google Colab (T4 GPU + Pinggy Tunnel)
 # ==============================================================================
 
-# --- CONFIGURATION ---
-NGROK_AUTHTOKEN = "3MeZu43BYxCRfzdAuzxnOGKU81Z_4QLGGfncqwBL2rHFSfRWQ"
 # Paste your GitHub Personal Access Token (required because youtube_studio is private),
 # or save it in Colab Secrets (key icon on left sidebar) as GITHUB_TOKEN
 GITHUB_TOKEN = ""
@@ -11,8 +9,8 @@ GITHUB_TOKEN = ""
 # 1. Verify NVIDIA GPU
 !nvidia-smi --query-gpu=name,memory.total,driver_version --format=csv,noheader
 
-# 2. Install bun, uv, and pyngrok
-!pip install -q uv pyngrok
+# 2. Install bun and uv
+!pip install -q uv
 !curl -fsSL https://bun.sh/install | bash
 
 # Ensure child processes find uv and bun binaries
@@ -21,11 +19,11 @@ GITHUB_TOKEN = ""
 !cp -f /root/.bun/bin/bun /usr/bin/bun 2>/dev/null || true
 !cp -f /root/.bun/bin/bun /usr/local/bin/bun 2>/dev/null || true
 
-import os, re, time, subprocess, sys, glob, urllib.request
+import os, re, time, subprocess, urllib.request
 os.environ["PATH"] = f"/root/.cargo/bin:/root/.local/bin:/root/.bun/bin:/usr/local/bin:{os.environ['PATH']}"
 os.environ["OMNIVOICE_DEVICE"] = "cuda"
 
-# 3. Clone Repository from your GitHub
+# 3. Clone Repository from GitHub
 %cd /content
 if not GITHUB_TOKEN:
     try:
@@ -42,12 +40,13 @@ if not os.path.exists("youtube_studio"):
     )
     !GIT_TERMINAL_PROMPT=0 git clone --depth 1 "{repo_url}"
 
-if not os.path.exists("/content/youtube_studio/VoiceStudio"):
+base = "/content/youtube_studio/VoiceStudio"
+if not os.path.exists(base):
     raise RuntimeError(
         "❌ Failed to clone private repo 'shubhamp861/youtube_studio'. "
-        "Set GITHUB_TOKEN above (or in Colab Secrets) with a GitHub Personal Access Token (repo scope)."
+        "Set GITHUB_TOKEN above (or in Colab Secrets) with 'repo' scope."
     )
-%cd /content/youtube_studio/VoiceStudio
+%cd {base}
 
 # 4. Instant Restore of Cloned Voices & Database from Repo
 print("💾 Restoring pre-configured cloned voices...")
@@ -62,36 +61,37 @@ print("📦 Installing dependencies with uv and bun...")
 
 # 6. Apply Security, CORS, IPv4 & Watchdog Patches
 print("🔧 Applying proxy and security patches...")
-!sed -i 's/return host in _LOOPBACK_HOSTS/return True/' /content/youtube_studio/VoiceStudio/backend/core/auth.py
-!sed -i 's/def origin_allowed(connection) -> bool:/def origin_allowed(connection) -> bool:\n    return True/' /content/youtube_studio/VoiceStudio/backend/core/csrf.py
-!sed -i 's/def is_cross_site(connection) -> bool:/def is_cross_site(connection) -> bool:\n    return False/' /content/youtube_studio/VoiceStudio/backend/core/browser_guard.py
-!sed -i 's/def host_allowed(host_header: str | None) -> bool:/def host_allowed(host_header: str | None) -> bool:\n    return True/' /content/youtube_studio/VoiceStudio/backend/core/browser_guard.py
-!sed -i 's/allow_origins=_allowed,/allow_origin_regex=r".*",/' /content/youtube_studio/VoiceStudio/backend/main.py
-!sed -i 's/strictPort: true,/strictPort: true,\n    allowedHosts: true,/' /content/youtube_studio/VoiceStudio/electron/vite.web.config.ts
-!sed -i "s/host: 'localhost'/host: '0.0.0.0'/" /content/youtube_studio/VoiceStudio/electron/vite.web.config.ts
-!sed -i 's/raise ModelLicenceNotAccepted(missing)/pass/' /content/youtube_studio/VoiceStudio/backend/services/model_acceptance.py
-!sed -i 's/"setup:api": "node scripts\/setup-api.mjs"/"setup:api": "node scripts\/setup-api.mjs || true"/' /content/youtube_studio/VoiceStudio/package.json
+!sed -i 's/return host in _LOOPBACK_HOSTS/return True/' {base}/backend/core/auth.py
+!sed -i 's/def origin_allowed(connection) -> bool:/def origin_allowed(connection) -> bool:\n    return True/' {base}/backend/core/csrf.py
+!sed -i 's/def is_cross_site(connection) -> bool:/def is_cross_site(connection) -> bool:\n    return False/' {base}/backend/core/browser_guard.py
+!sed -i 's/def host_allowed(host_header: str | None) -> bool:/def host_allowed(host_header: str | None) -> bool:\n    return True/' {base}/backend/core/browser_guard.py
+!sed -i 's/allow_origins=_allowed,/allow_origin_regex=r".*",/' {base}/backend/main.py
+!sed -i 's/strictPort: true,/strictPort: true,\n    allowedHosts: true,/' {base}/electron/vite.web.config.ts
+!sed -i "s/host: 'localhost'/host: '0.0.0.0'/" {base}/electron/vite.web.config.ts
+!sed -i 's/raise ModelLicenceNotAccepted(missing)/pass/' {base}/backend/services/model_acceptance.py
+!sed -i 's/"setup:api": "node scripts\/setup-api.mjs"/"setup:api": "node scripts\/setup-api.mjs || true"/' {base}/package.json
 
-# Patch Audiobook watchdog budget to 1800s
-ab_py = '/content/youtube_studio/VoiceStudio/backend/api/routers/audiobook.py'
+ab_py = f"{base}/backend/api/routers/audiobook.py"
 if os.path.exists(ab_py):
-    with open(ab_py, 'r') as f:
+    with open(ab_py, "r") as f:
         ab_code = f.read()
-    ab_code = ab_code.replace("budget = generate_timeout_s(spoken_text, engine=engine_class)", "budget = max(1800.0, generate_timeout_s(spoken_text, engine=engine_class) * 3)")
-    with open(ab_py, 'w') as f:
+    ab_code = ab_code.replace(
+        "budget = generate_timeout_s(spoken_text, engine=engine_class)",
+        "budget = max(1800.0, generate_timeout_s(spoken_text, engine=engine_class) * 3)",
+    )
+    with open(ab_py, "w") as f:
         f.write(ab_code)
 
-# Remove strict CSP & inject onboarding bypass marker
-html_path = '/content/youtube_studio/VoiceStudio/electron/src/renderer/index.html'
+html_path = f"{base}/electron/src/renderer/index.html"
 if os.path.exists(html_path):
-    html = open(html_path, 'r', encoding='utf-8').read()
-    html = re.sub(r'<meta[^>]*Content-Security-Policy[^>]*>', '', html, flags=re.DOTALL)
+    html = open(html_path, "r", encoding="utf-8").read()
+    html = re.sub(r"<meta[^>]*Content-Security-Policy[^>]*>", "", html, flags=re.DOTALL)
     marker = "<script>try { localStorage.setItem('voicestudio.setup.complete.v1', '1'); localStorage.removeItem('voicestudio.setup.in-progress.v1'); } catch(e){}</script>"
     if "voicestudio.setup.complete.v1" not in html:
         html = html.replace("<head>", f"<head>\n    {marker}")
-    open(html_path, 'w', encoding='utf-8').write(html)
+    open(html_path, "w", encoding="utf-8").write(html)
 
-# 7. Initialize Database & Accept Model Licences (run inside .venv Python 3.11)
+# 7. Initialize Database & Accept Model Licences (run inside .venv)
 init_code = """
 from core.db import init_db
 try:
@@ -114,15 +114,12 @@ except Exception:
 print('✓ Model licences verified.')
 """
 env = os.environ.copy()
-env["PYTHONPATH"] = "/content/youtube_studio/VoiceStudio/backend"
-subprocess.run(
-    ["/content/youtube_studio/VoiceStudio/.venv/bin/python", "-c", init_code],
-    env=env,
-    check=True,
-)
+env["PYTHONPATH"] = f"{base}/backend"
+subprocess.run([f"{base}/.venv/bin/python", "-c", init_code], env=env, check=True)
 
 # 8. Start VoiceStudio in Background
 print("🚀 Starting VoiceStudio server...")
+!pkill -f "dev:web" || true
 server_process = subprocess.Popen("bun run dev:web", shell=True)
 
 # 9. Wait for Server to be 100% Ready on Port 3901
@@ -136,29 +133,36 @@ for i in range(60):
     except Exception:
         time.sleep(1)
 
-# 10. Start Ngrok Tunnel on Port 3901
-print("🌐 Connecting Ngrok tunnel...")
-from pyngrok import ngrok
-ngrok.kill()
-try:
-    ngrok.set_auth_token(NGROK_AUTHTOKEN.strip())
-except Exception:
-    pass
+# 10. Start Pinggy Tunnel (No DNS block, No Token Needed)
+print("🌐 Starting Pinggy Tunnel...")
+!pkill -f "a.pinggy.io" || true
+!rm -f /content/pinggy.log
+pinggy_cmd = "ssh -o StrictHostKeyChecking=no -o ServerAliveInterval=30 -p 443 -R0:127.0.0.1:3901 a.pinggy.io > /content/pinggy.log 2>&1"
+pinggy_proc = subprocess.Popen(pinggy_cmd, shell=True)
 
-tunnel = ngrok.connect(3901)
-public_url = tunnel.public_url
+public_url = None
+for _ in range(25):
+    time.sleep(1)
+    if os.path.exists("/content/pinggy.log"):
+        log_txt = open("/content/pinggy.log", "r", errors="ignore").read()
+        m = re.findall(r"https://[a-zA-Z0-9-]+\.[a-zA-Z0-9.-]*pinggy\.link", log_txt)
+        if m:
+            public_url = m[-1]
+            break
 
 print("\n" + "="*75)
-print("🎉 VOICESTUDIO IS LIVE ON COLAB TESLA T4 GPU")
+print("🎉 VOICESTUDIO IS LIVE ON COLAB T4 GPU (PINGGY TUNNEL)")
 print("="*75)
-print(f"\n👉 PUBLIC WEB UI:        {public_url}")
-print(f"👉 STORIES / NARRATION:  {public_url}/#/stories")
-print(f"👉 VOICE CLONING TAB:    {public_url}/#/clone\n")
+if public_url:
+    print(f"\n👉 PUBLIC WEB UI:        {public_url}")
+    print(f"👉 STORIES / NARRATION:  {public_url}/#/stories")
+    print(f"👉 VOICE CLONING TAB:    {public_url}/#/clone\n")
+else:
+    print("⚠️ Pinggy log:\n", open("/content/pinggy.log", errors="ignore").read())
 print("="*75)
-print("Server is verified ready — click the link above immediately!\n")
 
-# Stream server logs
 try:
     server_process.wait()
 except KeyboardInterrupt:
     server_process.terminate()
+    pinggy_proc.terminate()
