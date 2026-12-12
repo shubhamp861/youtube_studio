@@ -54,6 +54,41 @@ print("💾 Restoring pre-configured cloned voices...")
 !rsync -a --ignore-existing saved_voices/ /root/.omnivoice/
 print("✓ Loaded all saved voices from repo!")
 
+# 4b. Restore Hugging Face Models from GitHub Release 'models-v1' (if uploaded)
+if not os.path.exists("/root/.cache/huggingface/hub") or not os.listdir("/root/.cache/huggingface/hub"):
+    try:
+        import requests
+        rel_r = requests.get(
+            "https://api.github.com/repos/shubhamp861/youtube_studio/releases/tags/models-v1",
+            headers={"Authorization": f"Bearer {GITHUB_TOKEN.strip()}", "Accept": "application/vnd.github+json"},
+            timeout=15,
+        )
+        if rel_r.status_code == 200:
+            assets = sorted(
+                [a for a in rel_r.json().get("assets", []) if a["name"].startswith("models_part_")],
+                key=lambda x: x["name"],
+            )
+            if assets:
+                print(f"📦 Restoring models from GitHub Release 'models-v1' ({len(assets)} parts)...")
+                os.makedirs("/content/model_parts", exist_ok=True)
+                os.makedirs("/root/.cache", exist_ok=True)
+                for a in assets:
+                    dl = requests.get(
+                        a["url"],
+                        headers={"Authorization": f"Bearer {GITHUB_TOKEN.strip()}", "Accept": "application/octet-stream"},
+                        stream=True,
+                    )
+                    dl.raise_for_status()
+                    with open(f"/content/model_parts/{a['name']}", "wb") as f:
+                        for chunk in dl.iter_content(chunk_size=8 * 1024 * 1024):
+                            if chunk:
+                                f.write(chunk)
+                !cat /content/model_parts/models_part_* | tar -xzf - -C /root/.cache/
+                !rm -rf /content/model_parts
+                print("✓ Models restored from GitHub Release!")
+    except Exception as e:
+        print(f"ℹ️ Release model restore skipped: {e}")
+
 # 5. Install Dependencies
 print("📦 Installing dependencies with uv and bun...")
 !bun install
