@@ -54,40 +54,68 @@ print("💾 Restoring pre-configured cloned voices...")
 !rsync -a --ignore-existing saved_voices/ /root/.omnivoice/
 print("✓ Loaded all saved voices from repo!")
 
-# 4b. Restore Hugging Face Models from GitHub Release 'models-v1' (if uploaded)
-if not os.path.exists("/root/.cache/huggingface/hub") or not os.listdir("/root/.cache/huggingface/hub"):
-    try:
-        import requests
-        rel_r = requests.get(
-            "https://api.github.com/repos/shubhamp861/youtube_studio/releases/tags/models-v1",
-            headers={"Authorization": f"Bearer {GITHUB_TOKEN.strip()}", "Accept": "application/vnd.github+json"},
+# 4b. Restore Hugging Face Models from GitHub Releases (tag 'models-v1' or latest release with assets)
+hub_dir = "/root/.cache/huggingface/hub"
+has_omnivoice = os.path.exists(hub_dir) and any("OmniVoice" in x for x in os.listdir(hub_dir))
+if not has_omnivoice:
+    import requests
+    headers = {"Accept": "application/vnd.github+json"}
+    if GITHUB_TOKEN and GITHUB_TOKEN.strip():
+        headers["Authorization"] = f"Bearer {GITHUB_TOKEN.strip()}"
+    rel = None
+    rel_r = requests.get(
+        "https://api.github.com/repos/shubhamp861/youtube_studio/releases/tags/models-v1",
+        headers=headers,
+        timeout=15,
+    )
+    if rel_r.status_code == 200:
+        rel = rel_r.json()
+    else:
+        all_r = requests.get(
+            "https://api.github.com/repos/shubhamp861/youtube_studio/releases",
+            headers=headers,
             timeout=15,
         )
-        if rel_r.status_code == 200:
-            assets = sorted(
-                [a for a in rel_r.json().get("assets", []) if a["name"].startswith("models_part_")],
-                key=lambda x: x["name"],
-            )
-            if assets:
-                print(f"📦 Restoring models from GitHub Release 'models-v1' ({len(assets)} parts)...")
-                os.makedirs("/content/model_parts", exist_ok=True)
-                os.makedirs("/root/.cache", exist_ok=True)
-                for a in assets:
-                    dl = requests.get(
-                        a["url"],
-                        headers={"Authorization": f"Bearer {GITHUB_TOKEN.strip()}", "Accept": "application/octet-stream"},
-                        stream=True,
-                    )
-                    dl.raise_for_status()
-                    with open(f"/content/model_parts/{a['name']}", "wb") as f:
-                        for chunk in dl.iter_content(chunk_size=8 * 1024 * 1024):
-                            if chunk:
-                                f.write(chunk)
+        if all_r.status_code == 200:
+            for item in all_r.json():
+                if item.get("assets"):
+                    rel = item
+                    break
+        else:
+            print(f"⚠️ GitHub Releases check failed ({all_r.status_code}): {all_r.text[:200]}")
+
+    if rel and rel.get("assets"):
+        assets = sorted(rel["assets"], key=lambda x: x["name"])
+        parts = [a for a in assets if a["name"].startswith("models_part_")]
+        tar_assets = [a for a in assets if a["name"].endswith((".tar.gz", ".tgz"))]
+        dl_list = parts or tar_assets
+        if dl_list:
+            print(f"📦 Downloading {len(dl_list)} model archive(s) from GitHub Release '{rel.get('tag_name')}'...")
+            os.makedirs("/content/model_parts", exist_ok=True)
+            os.makedirs("/root/.cache", exist_ok=True)
+            for a in dl_list:
+                print(f"   ⬇ {a['name']} ({a['size'] // (1024*1024)} MB)...")
+                dl = requests.get(
+                    a["url"],
+                    headers={**headers, "Accept": "application/octet-stream"},
+                    stream=True,
+                )
+                dl.raise_for_status()
+                with open(f"/content/model_parts/{a['name']}", "wb") as f:
+                    for chunk in dl.iter_content(chunk_size=8 * 1024 * 1024):
+                        if chunk:
+                            f.write(chunk)
+            if parts:
                 !cat /content/model_parts/models_part_* | tar -xzf - -C /root/.cache/
-                !rm -rf /content/model_parts
-                print("✓ Models restored from GitHub Release!")
-    except Exception as e:
-        print(f"ℹ️ Release model restore skipped: {e}")
+            else:
+                for a in tar_assets:
+                    !tar -xzf "/content/model_parts/{a['name']}" -C /root/.cache/
+            !rm -rf /content/model_parts
+            print("✓ Models restored from GitHub Release:", os.listdir(hub_dir) if os.path.exists(hub_dir) else "extracted")
+        else:
+            print("ℹ️ Release found, but no models_part_* or .tar.gz assets:", [a["name"] for a in assets])
+    else:
+        print("ℹ️ No GitHub Release with model assets found yet (models will download from Hugging Face on first run).")
 
 # 5. Install Dependencies
 print("📦 Installing dependencies with uv and bun...")
